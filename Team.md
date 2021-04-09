@@ -18,7 +18,7 @@ Level designer
 
 **Saige Omernik (102566876)**  
 Character designer  
-[Email](saigeomernik@gmail.com)
+[GitHub](https://github.com/accesscodex), [Email](saigeomernik@gmail.com)
 
 ## Programming
 
