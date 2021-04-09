@@ -10,7 +10,7 @@ Character modeller and animator
 
 **Michael Theuy (102541446)**  
 Environment modeller  
-[GitHub](https://github.com/Mtheuy), [Email](mailto:102541446@student.swin.edu.au)
+[GitHub](https://github.com/Mtheuy), [Email](mailto:mtheuy@gmail.com)
 
 **Jet Proposch (102117245)**  
 Level designer  
