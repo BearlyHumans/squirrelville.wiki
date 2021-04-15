@@ -19,3 +19,12 @@
 * [Camera](https://github.com/102747419/definitely-humans/wiki/Camera)
 * [Controls](https://github.com/102747419/definitely-humans/wiki/Controls)
 * [NPCs](https://github.com/102747419/definitely-humans/wiki/NPCs)
+
+**Research**
+
+* [Alert Behaviour](https://github.com/102747419/definitely-humans/wiki/Alert-Behaviour)
+* [Investigative Behaviour](https://github.com/102747419/definitely-humans/wiki/Investigative-Behaviour)
+* [Play Behaviour](https://github.com/102747419/definitely-humans/wiki/Play-Behaviour)
+* [Grooming Behaviour](https://github.com/102747419/definitely-humans/wiki/Grooming-Behaviour)
+* [Foraging Behaviour](https://github.com/102747419/definitely-humans/wiki/Foraging-Behaviour)
+* [Caching Behaviour](https://github.com/102747419/definitely-humans/wiki/Caching-Behaviour)
