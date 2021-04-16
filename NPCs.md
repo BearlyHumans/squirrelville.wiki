@@ -7,7 +7,7 @@ Humans will different behaviour depending on location:
 ### Park
 * In the parks there will be various humans going about their daily routines
 * Humans will behave differently towards the player depending on activity 
-* 
+** here
 
 ### Houses
 * Every human will behave hostile towards the player when found in their house
