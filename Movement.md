@@ -1,6 +1,6 @@
 ## Stages of movement
 
-The player has many movement techniques to provide them with an enjoyable experience, that also switches around to assist them in their ever-shifting goals. There are three forms that are dictated by the number of food items that the player is currently holding. 
+The player has many movement techniques to provide them with an enjoyable experience, that also switches around to assist them in their ever-shifting goals. There are two forms that are dictated by the number of food items that the player is currently holding. 
 
 ### Nimble
 
@@ -8,13 +8,7 @@ The player has many movement techniques to provide them with an enjoyable experi
 **Abilities:** Walk, run, jump, climb, glide
 
 This will be active while the player is surveying and scoping the area, and provides players with the most vertical movement options to accommodate this.
-
-### Scavenger
-
-**Food:** 3-5 pieces  
-**Abilities:** Walk, run, push, jump, glide
-
-The player has lost their ability due to their increased weight. Their other abilities will be slightly worsened, such as a weaker jump and less effective glide.
+Each piece of food the player eats while in this form will cause them to move marginally slower.
 
 ### Ball
 
