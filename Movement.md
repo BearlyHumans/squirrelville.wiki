@@ -20,6 +20,16 @@ The player will transition into ball form once they are carrying the maximum num
 
 The player's movement here will be heavily reliant on using the shape of the world to gain momentum. Kick boost will give the player a boost to reach these high speeds, but won't be able to take them as far as smart use of the level will. Once at certain speed thresholds, the player can smash away obstacles previously only pushable whiles in the scavenger form.
 
+## Individual movement design
+
+### Gliding
+
+The squirrel's movement will need to be very smooth, meaning we need to make different moves seamlessly move into one another. For the glide this means the player should be able to transition from gliding to running, running to gliding, climbing to gliding etc. without being forced to stop or slow down. Through skillful maneuvering the player will be able to travel faster and further while gliding vs on foot, rewarding skillful and risky play. 
+
+The player will be able to initiate a glide from any spot higher than a flat plane, encouraging frequent use of this movement ability. 
+
+`How can we make it more usable in many situations? If it's not too tricky to let players glide up and down based on their current speed and force (like having fast movement downwards allows them to angle upwards to shoot up), that would make it much more skill-based and fun`
+
 ## State graph
 
 _[state graph goes here]_
