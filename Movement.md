@@ -8,6 +8,7 @@ The player has many movement techniques to provide them with an enjoyable experi
 **Abilities:** Walk, run, jump, climb, glide
 
 This will be active while the player is surveying and scoping the area, and provides players with the most vertical movement options to accommodate this.
+
 Each piece of food the player eats while in this form will cause them to move marginally slower.
 
 ### Ball
