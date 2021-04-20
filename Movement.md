@@ -14,11 +14,11 @@ Each piece of food the player eats while in this form will cause them to move ma
 ### Ball
 
 **Food:** 6 pieces  
-**Abilities:** Roll, kick boost, smash (with speed)
+**Abilities:** Roll, kick boost, exponential speed through momentum
 
 The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food.
 
-The player's movement here will be heavily reliant on using the shape of the world to gain momentum. Kick boost will give the player a boost to reach these high speeds, but won't be able to take them as far as smart use of the level will. Once at certain speed thresholds, the player can smash away obstacles previously only pushable whiles in the scavenger form.
+The player's movement here will be heavily reliant on using the shape of the world to gain momentum. Kick boost will give the player a boost to reach these high speeds, but won't be able to take them as far as smart use of the world will.
 
 References:
 * https://youtu.be/iv2C8qpD45w?t=320
