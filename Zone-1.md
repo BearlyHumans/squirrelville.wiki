@@ -1,4 +1,4 @@
-# Zone 1: The Suburb
+# Zone 1 Overview
 ## _The Park, The Playground, Neighborhood, House 1 and House 2_
 
 `insert map of whole area`
