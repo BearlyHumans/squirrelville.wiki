@@ -20,6 +20,10 @@
 * [Controls](https://github.com/102747419/definitely-humans/wiki/Controls)
 * [NPCs](https://github.com/102747419/definitely-humans/wiki/NPCs)
 
+**Levels**
+
+* [Zone 1: The Suburb](
+
 **Animation**
 
 * [Squirrel](https://github.com/102747419/definitely-humans/wiki/Squirrel-Animation)
