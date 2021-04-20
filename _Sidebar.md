@@ -20,6 +20,9 @@
 * [Controls](https://github.com/102747419/definitely-humans/wiki/Controls)
 * [NPCs](https://github.com/102747419/definitely-humans/wiki/NPCs)
 
+**Animation**
+* [Squirrel](https://github.com/102747419/definitely-humans/wiki/Squirrel-Animation)
+
 **Research**
 
 * [Alert Behaviour](https://github.com/102747419/definitely-humans/wiki/Alert-Behaviour)
