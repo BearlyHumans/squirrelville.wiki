@@ -26,3 +26,75 @@ _What does this mean?_
 
 * To give players opportunities for self-expression and to be silly
 * To not be boring for more experienced players; give them chances to pull off more advanced maneuvers through levels rather than the critical path through utilisation of both the level and their own moveset
+
+
+***
+
+# Zone 1 - Area 1: The Park
+
+`Insert map of area`
+
+### What is the purpose of this area?
+
+Players will be strongly guided into the park as the first area to explore and get food, and to learn in a slightly higher (but still low) pressure environment.
+
+This area will also function as a much faster route to the rest of the level for more observant and skilled players later on, as well as being a fun and open environment for them to roll back through each time they go back to King Koala.
+
+### Layout/critical path
+
+`insert pathing map`
+
+The player will enter from the bottom of the level after leaving koala king, and will be presented with a lot of information. There are a number of guards in place to ensure that most players will at least see the picnicking humans, like the layout of the trees, the line of sight between the close piece of food, and the massive tree at the top left corner of the park.
+
+The humans will have (technically) infinite pieces of food coming from a picnic basket, with only a few visible at a time. If the player enters the grassy area zoned by the road with the humans, they will throw a piece of food towards the player, signaling their friendliness and allowing the player to feel safe to test their boundaries. The trees and hilliness bin around here will provide an easy way for players to escape the humans if they decide to steal directly from the humans on top of the given food. The humans will only chase the player to the road surrounding them, no further,
+
+This will teach the player that humans can be friendly, but actively encroaching on their property will anger them. 
+
+Players will also be in this area a lot throughout the entire game to enter later areas, and the giant tree in the corner will provide players quite a decent shortcut to those areas if observant enough. `not necessary if using stumps now`
+
+# Zone 1 - Area 2: The Playground
+
+`insert map`
+
+### What is the purpose of this area?
+
+This is essentially an extension of the park, but is a guiding path towards the neighborhood. Other than guiding the player into the two houses, this area functions as a place for players to gain further confidence with their moveset with no interference from the game’s systems i.e. hostile humans
+
+There will be one human here, but is entirely non-hostile no matter what the player does, and will give the player a piece of food as they come by throughout the game, endearingly.
+
+### Layout/critical path
+
+`insert critical path map`
+
+Players will be entering and exiting this area from a number of different angles, namely from the north and west, so the area has a symmetrical framing and pathing from either.
+
+They are visually encouraged to follow the road around the playground, but going through the playground is faster, which requires use of their movement.
+
+Players will most likely spend little time here, but the old person on the bench will make this area more memorable, allowing players to form an emotional attachment to them and this area.
+
+# Zone 1 - Area 3: House 1
+`insert map`
+
+### What is the purpose of this area?
+
+Most players will have learned the controls and will have a better idea of how things work, including how people will react to them. 
+
+This house will have multiple open and uncontested entrances(very inviting), with the owner doing work underneath her car. Players should feel like this is a safe way to go, and they will be able to steal easily. 
+
+However, the challenge of this house will come into play when the owner comes inside once the player enters the hard-to-escape back of the house, creating a tense moment, and allowing them to exercise their new knowledge of the house’s layout 
+
+### Layout/critical path
+
+`insert critical path map`
+
+Players will have a number of easy entrances -- the garage, the front door, a front window and a back window will all be wide open with no one there. Food will be visible from all of these areas, giving the player a direction.
+
+No matter where they start, they will end up in the kitchen while needing more food, which is placed in a way that will naturally get them to a higher elevation, giving them line of sight to both the study, where the last pieces of food will likely be, and also the garage. 
+
+Once the player enters the study, the woman will get up and begin roaming the house.
+
+The woman will enter the bedroom periodically, which will give the player time to get their final pieces of food.
+
+The house’s shape will then allow for an exciting, high-speed escape, back through the front door, bedroom window or garage door
+
+
