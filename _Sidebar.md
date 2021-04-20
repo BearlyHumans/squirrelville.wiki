@@ -22,7 +22,7 @@
 
 **Levels**
 
-* [Zone 1: The Suburb](
+* [Zone 1: The Suburb](https://github.com/102747419/definitely-humans/wiki/Zone-1:-The-Suburb)
 
 **Animation**
 
