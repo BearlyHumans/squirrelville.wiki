@@ -20,6 +20,9 @@ The player will transition into ball form once they are carrying the maximum num
 
 The player's movement here will be heavily reliant on using the shape of the world to gain momentum. Kick boost will give the player a boost to reach these high speeds, but won't be able to take them as far as smart use of the level will. Once at certain speed thresholds, the player can smash away obstacles previously only pushable whiles in the scavenger form.
 
+References:
+* https://youtu.be/iv2C8qpD45w?t=320
+
 ## Individual movement design
 
 ### Gliding
