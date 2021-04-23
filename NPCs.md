@@ -18,3 +18,11 @@ Humans will different behaviour depending on location:
 * The human will move faster and if they catch the player will take the food and throw the player out
 * Each human in their houses will have specific paths and routines
 
+### Humans will have:
+* Ability to have chase player
+* A line of sight to detect the player
+* Detect if the player has food taken from near by them and chase the player
+* Catch the player
+* Routines when in their houses
+* Wandering functionality, to wander around the park
+* Path finding, ability to have a path set for them to follow
