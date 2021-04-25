@@ -9,9 +9,7 @@
 
 **Narrative**
 
-* [Concept](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#concept)
-* [Setting](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#setting)
-* [Story/Plot](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#story--plot)
+* [Story and Plot](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#story--plot)
 
 **The Machinery**
 
