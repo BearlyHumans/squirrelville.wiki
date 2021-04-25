@@ -15,6 +15,7 @@
 
 **The Machinery**
 
+* [The Loop]()
 * [Movement](https://github.com/102747419/definitely-humans/wiki/Movement)
 * [Camera](https://github.com/102747419/definitely-humans/wiki/Camera)
 * [Controls](https://github.com/102747419/definitely-humans/wiki/Controls)
