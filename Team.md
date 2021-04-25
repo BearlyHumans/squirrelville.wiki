@@ -31,5 +31,5 @@ Character movement and prototyping
 [GitHub](https://github.com/coolasjake), [Email](mailto:coolasjake8@gmail.com)
 
 **Jordan Epstein (102747419)**  
-Character movement and "Git guru"  
+Character movement and "Git Guru"  
 [GitHub](https://github.com/102747419), [Email](mailto:102747419@student.swin.edu.au)
