@@ -4,7 +4,7 @@ The player has many movement techniques to provide them with an enjoyable experi
 
 ### Nimble
 
-**Food:** 0-2 pieces  
+**Food:** 0-10 pieces  
 **Abilities:** Walk, run, jump, climb, glide
 
 This will be active while the player is surveying and scoping the area, and provides players with the most vertical movement options to accommodate this.
@@ -13,7 +13,7 @@ Each piece of food the player eats while in this form will cause them to move ma
 
 ### Ball
 
-**Food:** 6 pieces  
+**Food:** 10 pieces  
 **Abilities:** Roll, kick boost, exponential speed through momentum
 
 The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food.
