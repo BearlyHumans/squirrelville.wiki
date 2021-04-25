@@ -13,7 +13,7 @@
 * [Setting](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#setting)
 * [Story/Plot](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#story--plot)
 
-**Gameplay**
+**The Machinery**
 
 * [Movement](https://github.com/102747419/definitely-humans/wiki/Movement)
 * [Camera](https://github.com/102747419/definitely-humans/wiki/Camera)
