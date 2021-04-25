@@ -7,7 +7,7 @@
 * [Software](https://github.com/102747419/definitely-humans/wiki/Software)
 * [References](https://github.com/102747419/definitely-humans/wiki/References)
 
-**Concept**
+**Narrative**
 
 * [Concept](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#concept)
 * [Setting](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#setting)
