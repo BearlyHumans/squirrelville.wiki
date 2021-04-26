@@ -4,7 +4,7 @@
 * [Design Pillars](https://github.com/102747419/definitely-humans/wiki/Design-Pillars)
 * [Team](https://github.com/102747419/definitely-humans/wiki/Team)
 * [Scope](https://github.com/102747419/definitely-humans/wiki/Scope)
-* [Target Audience and System](https://github.com/102747419/definitely-humans/wiki/Target-Audience-and-System)
+* [Target Audience and System](https://github.com/102747419/definitely-humans/wiki/Target-Audience)
 * [Process](https://github.com/102747419/definitely-humans/wiki/Process)
 * [Software](https://github.com/102747419/definitely-humans/wiki/Software)
 * [References](https://github.com/102747419/definitely-humans/wiki/References)
