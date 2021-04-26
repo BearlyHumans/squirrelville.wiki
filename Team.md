@@ -33,3 +33,6 @@ Character movement and prototyping
 **Jordan Epstein (102747419)**  
 Character movement and "Git Guru"  
 [GitHub](https://github.com/102747419), [Email](mailto:102747419@student.swin.edu.au)
+
+## Music
+
