@@ -14,7 +14,7 @@ Each zone will be entirely open within itself, made up of a number of smaller ar
 _What does this mean?_
 * Learning their full move set and how it interacts with the world around them
 * How food changes their capability and exactly what these changes are
-* The full loop: they need to scout for food, collect it, and return the food to Koala King
+* The full tertiary loop: they need to scout for food, collect it, and return the food to Koala King
 
 **To be accessible as an introduction**
 
