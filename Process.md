@@ -1,8 +1,6 @@
 ## Version control
 
-Git is the version control tool system we are using to work collaboratively and organise our project files.
-
-Our project is being hosted in a repository on GitHub (what you're on right now!). We have found GitHub to integrate much more effortlessly into our workflow than other alternatives like BitBucket.
+[Git](https://git-scm.com/) is the version control tool system we are using to work collaboratively and organise our project files. Our project is being hosted in a repository on [GitHub](https://github.com/) (what you're on right now!). We have found GitHub to integrate much more effortlessly into our workflow than other alternatives like BitBucket.
 
 ## Implementing and reviewing features
 
@@ -16,4 +14,4 @@ Communication among the team is conducted through [Discord](https://discord.com/
 
 ## Task organisation
 
-Trello... Kanban board... yadda yadda yadda
+[Trello](https://trello.com/)... Kanban board... yadda yadda yadda
