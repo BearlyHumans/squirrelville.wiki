@@ -5,7 +5,7 @@ The player has many movement techniques to provide them with an enjoyable experi
 ### Nimble
 
 **Food:** 0-10 pieces  
-**Abilities:** Walk, run, jump, climb, glide
+**Abilities:** Walk, sprint, jump, climb, glide
 
 This will be active while the player is surveying and scoping the area, and provides players with the most vertical movement options to accommodate this.
 
@@ -14,7 +14,7 @@ Each piece of food the player eats while in this form will cause them to move ma
 ### Ball
 
 **Food:** 10 pieces  
-**Abilities:** Roll, kick boost, exponential speed through momentum
+**Abilities:** Roll, kick boost
 
 The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food.
 
@@ -23,13 +23,53 @@ The player's movement here will be heavily reliant on using the shape of the wor
 References:
 * https://youtu.be/iv2C8qpD45w?t=320
 
-## Individual movement design
+## Individual movement design: Nimble Form
+
+### Walking
+
+On pushing the analogue stick, players will walk at a swift, but controllable speed. This will mainly be useful for more precise moments, like indoors or on top of trees. 
+
+The squirrel will be completely silent while walking, unless overridden by something in the level, like a security system.
+
+### Sprinting
+
+Players will have one button that does most of their enhanced movement, which will primarily focus around transitioning into and out of sprinting. 
+
+On pressing this button, the squirrel will do a short dash, and then settle into a more consistent sprinting speed. There will be a very short cooldown to avoid spamming, but the player should feel that this action is almost always available, in order to mimic the jitteriness of real squirrels' movement.
+
+Players will make a small amount of noise while sprinting -- with nearby entities able to detect their presence but not pinpoint their location.
+
+### Jumping
+
+Jumping is essentially a short hop to allow for a transition of states into climbing or gliding. Climbing will initiate if a player jumps into an object, and using the dash from a sprint right before a jump will provide extra force that skilled players can utilise to cross distances quickly.
+
+### Climbing
+
+Climbing will initiate when a player jumps into an object or sprints into it, and will be very sticky. 
+
+The player cannot not fall off while climbing unless they reach the top of the object they are climbing, or they jump, which will send them backwards.
 
 ### Gliding
 
 The squirrel's movement will need to be very smooth, meaning we need to make different moves seamlessly move into one another. For the glide this means the player should be able to transition from gliding to running, running to gliding, climbing to gliding etc. without being forced to stop or slow down. Through skillful maneuvering the player will be able to travel faster and further while gliding vs on foot, rewarding skillful and risky play. 
 
 The player will be able to initiate a glide from any spot higher than a flat plane, encouraging frequent use of this movement ability. 
+
+## Individual movement design: Ball Form
+
+### Roll
+
+While in ball form, walking and sprinting is replaced with rolling. This will function as is expected based on natural physics, with the player's speed being based on their current momentum, allowing for exponential speed (to a limit). 
+
+Crashing head-on into an object will stop the player, and set their momentum to 0. If they bump into a smaller object that can be slid off, like a small tree, then their momentum will be slightly lowered, but will slide past it and continue moving.
+
+The aim is to reward clever positioning and movement, and create an exciting moment of incredibly fast action that the player _wants_ to reach.
+
+### Kick Boost
+
+The kick boost will be activated with the sprint button, and will function quite similarly to the dash tied to the sprint, including having the same cooldown system. 
+
+The kick boost will allow the player to give themselves a small boost of speed if they are struggling to use the level in a good way. This will give players a similar experience, and make them feel they have more agency in their movement with such a contrast to their previous moveset in Nimble Form
 
 ## State graph
 
