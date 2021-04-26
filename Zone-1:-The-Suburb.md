@@ -44,7 +44,18 @@ Players will be strongly guided into the park as the first area to explore and g
 
 This area will also function as a much faster route to the rest of the level for more observant and skilled players later on, as well as being a fun and open environment for them to roll back through each time they go back to King Koala.
 
-### Layout/critical path
+### General AI Outline
+
+In the park there will be various humans going about their daily routines, with different reactions depending on the activity:
+
+**Picnic**
+* Will chase the player if food is taken from their blanket or from their hands
+* Will give the player a few pieces of food, and will clearly be friendly unless they have stolen from them
+
+**Roaming**
+* These humans will be walking and running around the park, and will ignore the player unless they climb on them
+
+### Area Description
 
 `insert pathing map`
 
@@ -66,6 +77,10 @@ This is essentially an extension of the park, but is a guiding path towards the 
 
 There will be one human here, but is entirely non-hostile no matter what the player does, and will give the player a piece of food as they come by throughout the game, endearingly.
 
+### General AI Outline
+
+* An old man on the bench will give free food to the player when approached, with a long time between in order to avoid exploitation
+
 ### Layout/critical path
 
 `insert critical path map`
@@ -86,6 +101,11 @@ Most players will have learned the controls and will have a better idea of how t
 This house will have multiple open and uncontested entrances(very inviting), with the owner doing work underneath her car. Players should feel like this is a safe way to go, and they will be able to steal easily. 
 
 However, the challenge of this house will come into play when the owner comes inside once the player enters the hard-to-escape back of the house, creating a tense moment, and allowing them to exercise their new knowledge of the house’s layout 
+
+### General AI Outline
+
+* The human will be under their car no matter what until the player reaches the study
+* Once the player reaches the study, the human will patrol from the kitchen to the bedroom, and repeat this loop unless having spotted the player
 
 ### Layout/critical path
 
