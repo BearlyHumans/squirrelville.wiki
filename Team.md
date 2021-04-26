@@ -34,5 +34,12 @@ Character movement and prototyping
 Character movement and "Git Guru"  
 [GitHub](https://github.com/102747419), [Email](mailto:102747419@student.swin.edu.au)
 
-## Music
+## Audio
 
+**Callum Lee Gow**  
+Sound design and music  
+[Email](mailto:callum.leegow@gmail.com)
+
+**Andy Allardice**  
+Sound design and music  
+[Email](mailto:andyallardice@gmail.com)
