@@ -5,4 +5,5 @@
 **Team communication**: [Discord](https://discord.com/)  
 **Modelling**: [Blender](https://www.blender.org/)  
 **Design**: _TBD_  
-**Art**: _TBD_
+**Art**: _TBD_  
+**Audio**: _TBD_
