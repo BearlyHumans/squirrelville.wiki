@@ -1,0 +1,19 @@
+## Version control
+
+Git is the version control tool system we are using to work collaboratively and organise our project files.
+
+Our project is being hosted in a repository on GitHub (what you're on right now!). We have found GitHub to integrate much more effortlessly into our workflow than other alternatives like BitBucket.
+
+## Implementing and reviewing features
+
+Each new feature, change, or bug fix is implemented on a new branch. At least one review is required before it can be merged into the main branch.
+
+Reviewers should refer to the requirements of the tasks the branch is addressing in order to determine whether it's in a good state to be merged.
+
+## Team communication
+
+Communication among the team is conducted through [Discord](https://discord.com/), a free group chatting platform. Discord was chosen because, as a group primarily consisting of gamers, we have the most experience using Discord over alternatives like Slack. Furthermore, unlike Slack, Discord has voice and video sharing capabilities which make it much easier to collaborate online.
+
+## Task organisation
+
+Trello... Kanban board... yadda yadda yadda
