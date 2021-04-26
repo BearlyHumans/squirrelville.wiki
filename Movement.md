@@ -31,8 +31,6 @@ The squirrel's movement will need to be very smooth, meaning we need to make dif
 
 The player will be able to initiate a glide from any spot higher than a flat plane, encouraging frequent use of this movement ability. 
 
-`How can we make it more usable in many situations? If it's not too tricky to let players glide up and down based on their current speed and force (like having fast movement downwards allows them to angle upwards to shoot up), that would make it much more skill-based and fun`
-
 ## State graph
 
 _[state graph goes here]_
