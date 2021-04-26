@@ -3,10 +3,10 @@
 **Left stick:** Move player  
 **Right stick:** Move camera  
 **Bottom face button:** Jump  
-**Left face button:** Run/climb/glide (enhanced movement button)  
-**Right face button:** Squeak (hold to bark)  
-**Left trigger:** Grab food  
-**Right trigger:** Eat held food, or spit out last food eaten while nothing is held
+**Left face button:** Sprint/climb/glide (contextual)  
+**Right face button:** Squeak (hold and release to bark)  
+**Left trigger:** Eat food 
+**Right trigger:** Spit out last eaten food
 
 ## Keyboard and mouse
 
