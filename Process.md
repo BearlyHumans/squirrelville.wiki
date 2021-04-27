@@ -14,4 +14,6 @@ Communication among the team is conducted through [Discord](https://discord.com/
 
 ## Task organisation
 
-[Trello](https://trello.com/)... Kanban board... yadda yadda yadda
+[Trello](https://trello.com/) is a Kanban board used to manage the tasks that make up our project.
+
+Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check / Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column.
