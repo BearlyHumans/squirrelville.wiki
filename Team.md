@@ -4,7 +4,7 @@
 Level designer  
 [GitHub](https://github.com/tobyamiel), [Email](mailto:102376266@student.swin.edu.au)
 
-**Luke Perry**  
+**Luke Perry (101466564)**  
 Character modeller and animator  
 [GitHub](https://github.com/lukeperry1998), [Email](mailto:Lukeperry1998@outlook.com)
 
