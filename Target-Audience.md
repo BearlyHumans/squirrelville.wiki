@@ -13,7 +13,3 @@ _insert evidence here_
 `In this instance the brand is simultaneously the game, the developer and the publisher, who all may convey very particular characteristics that you wish to leverage.`
 `Present an overview of your target demographic`
 `Substantiate your claim with reference to government, industry or academically-sourced statistics.`
-
-## Target system
-
-The game will target computers running Windows, Mac or Linux.
