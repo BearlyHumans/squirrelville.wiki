@@ -1,8 +1,6 @@
-## Various humans will exist and will act as an obstacle to the squirrel in their mission to steal food.
-
 ## Behaviours
 
-Humans will unique behaviour depending on location, outlined in their respective level outlines.
+Various humans will exist and will act as an obstacle to the squirrel in their mission to steal food. They will have unique behaviours depending on location, described in their respective level outlines.
 
 More consistently, all humans will have:
 
@@ -10,5 +8,7 @@ More consistently, all humans will have:
 * A line of sight to detect the player
 * The ability to detect if the player has stolen their own food
 * The ability to catch the player
-* Routines 
-* Pathfinding: the ability to have a path set for them to follow
+* Routines
+* Pathfinding, including to the player when chasing
+
+NPC's exist in Squirrelville to provide the player a challenging and unpredictable obstacle to toy with, and to be a primary tool to create player-led humour.
