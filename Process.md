@@ -16,4 +16,13 @@ Communication among the team is conducted through [Discord](https://discord.com/
 
 [Trello](https://trello.com/) is a Kanban board used to manage the tasks that make up our project.
 
-Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check / Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column.
+Tasks begin in the "Backlog" column and make their way through each of the columns as the task is worked on. All of the columns are:
+
+* **Backlog:** Tasks that need to be completed but not urgently.
+* **Priority:** Tasks that need to be worked on very soon.
+* **Doing:** Currently working on the task.
+* **Ongoing:** Tasks that are constantly being worked on over the duration of the project.
+* **Check/Review:** Tasks that are awaiting someone to check it.
+* **Completed:** Completed tasks.
+
+Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check/Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column.
