@@ -1,5 +1,3 @@
-## Story and Plot
-
 _YOU, a cheeky Texan squirrel find a crate full of food just lying around, so you hop in and eat it all!_
 
 _Problem is, the crate was headed for Australia, and belongs to a mean group of Koalas led by King Koala, and you quickly find yourself indebted to them to return the missing food._
