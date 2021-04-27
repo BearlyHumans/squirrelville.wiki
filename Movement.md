@@ -74,3 +74,7 @@ The kick boost will allow the player to give themselves a small boost of speed i
 ## State graph
 
 _[state graph goes here]_
+
+## Fast Travel
+
+As the player will eventually need to cover quite massive distances as they progress through the game, Koala King will have a giant catapult to act as a one-way fast travel to allow players to begin at the area they are up to, while still allowing them the enjoyment of rolling all the way back at high speeds.
