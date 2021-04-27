@@ -2,6 +2,8 @@ The world will be semi-open, segmented into three main zones: suburb, farm and s
 
 Each zone will be entirely open within itself, made up of a number of smaller areas that present the player with various fluid challenges, primarily revolving around testing their movement skills. Once the player has collected a certain threshold of food in that zone by completing these challenges, the next is opened for them to explore.
 
+If a player attempts to escape the edges of the world, onlooking koalas will boot them back in.
+
 # Zone 1 Overview
 ## _The Park, The Playground, Neighborhood, House 1 and House 2_
 
