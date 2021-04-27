@@ -1,12 +1,12 @@
 **Introduction**
 
 * [Home](https://github.com/102747419/definitely-humans/wiki)
-* [Design Pillars](https://github.com/102747419/definitely-humans/wiki/Design-Pillars)
 * [Team](https://github.com/102747419/definitely-humans/wiki/Team)
-* [Scope](https://github.com/102747419/definitely-humans/wiki/Scope)
 * [Target Audience](https://github.com/102747419/definitely-humans/wiki/Target-Audience)
+* [Platform](https://github.com/102747419/definitely-humans/wiki/Platform)
 * [Process](https://github.com/102747419/definitely-humans/wiki/Process)
 * [Software](https://github.com/102747419/definitely-humans/wiki/Software)
+* [Scope](https://github.com/102747419/definitely-humans/wiki/Scope)
 * [References](https://github.com/102747419/definitely-humans/wiki/References)
 
 **Narrative**
@@ -15,6 +15,7 @@
 
 **The Machinery**
 
+* [Design Pillars](https://github.com/102747419/definitely-humans/wiki/Design-Pillars)
 * [The Loop](https://github.com/102747419/definitely-humans/wiki/The-Loop)
 * [Movement](https://github.com/102747419/definitely-humans/wiki/Movement)
 * [Camera](https://github.com/102747419/definitely-humans/wiki/Camera)
