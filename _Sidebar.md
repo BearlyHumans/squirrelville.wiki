@@ -12,6 +12,7 @@
 **Narrative**
 
 * [Story and Plot](https://github.com/102747419/definitely-humans/wiki/Concept-and-Story#story--plot)
+* [Intro Cutscene](https://github.com/102747419/definitely-humans/wiki/Intro-Cutscene)
 
 **The Machinery**
 
