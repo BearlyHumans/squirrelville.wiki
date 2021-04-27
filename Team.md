@@ -14,7 +14,7 @@ Environment modeller
 
 **Jet Proposch (102117245)**  
 Level designer  
-[Email](mailto:jethro@troublemag.com)
+[GitHub](https://github.com/Jet-Troublemag), [Email](mailto:jethro@troublemag.com)
 
 **Saige Omernik (102566876)**  
 Character designer  
