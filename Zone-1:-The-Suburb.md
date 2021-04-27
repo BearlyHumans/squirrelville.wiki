@@ -44,7 +44,7 @@ _What does this mean?_
 
 Players will be strongly guided into the park as the first area to explore and get food, and to learn in a slightly higher (but still low) pressure environment.
 
-This area will also function as a much faster route to the rest of the level for more observant and skilled players later on, as well as being a fun and open environment for them to roll back through each time they go back to King Koala.
+This area will also function as a much faster route to the rest of the level for more observant and skilled players later on, as well as being a fun and open environment for them to roll back through each time they go back to King Koala. `not necessary if using stumps and catapult`
 
 ### General AI Outline
 
