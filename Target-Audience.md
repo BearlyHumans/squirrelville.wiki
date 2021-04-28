@@ -2,12 +2,8 @@ Squirrelville is a game specifically targeted to make people feel the joy of bei
 
 We are specifically avoiding the potential dark angles of our story, and will play into slapstick comedy elements to further appeal to this audience.
 
-Therefore, the game will be targeted to a younger demographic from about 12-18, similar to audiences of games like Untitled Goose Game, Goat Simulator, and Super Mario Odyssey.
+Therefore, the game will be targeted to a younger demographic from about 12-18, similar to audiences of games like Untitled Goose Game, Goat Simulator, and Super Mario Odyssey. 
 
-_insert evidence here_
+Games that promise this kind of freedom within a structured context have recently , particularly due to platforms like Twitch and YouTube; with their primary audience also feeding into our target demographic. This boom is emblemised by the explosion in popularity of games like Among Us, Untitled Goose Game, and even the 'battle royale' genre, which all have a similar focus on player freedom and expression that Squirrelville does.
 
-`brief: What makes your product unique in terms of its branding?`
-`What kinds of concepts and emotions do you aim to associate with the brand?`
-`In this instance the brand is simultaneously the game, the developer and the publisher, who all may convey very particular characteristics that you wish to leverage.`
-`Present an overview of your target demographic`
-`Substantiate your claim with reference to government, industry or academically-sourced statistics.`
+https://journals-sagepub-com.ezproxy.lib.swin.edu.au/doi/full/10.1177/0163443718818363 
