@@ -3,8 +3,9 @@
 **Organisation**
 
 * [Team](https://github.com/102747419/definitely-humans/wiki/Team)
-* [Target Audience](https://github.com/102747419/definitely-humans/wiki/Target-Audience)
 * [Platform](https://github.com/102747419/definitely-humans/wiki/Platform)
+* [Intended Audience](https://github.com/102747419/definitely-humans/wiki/Target-Audience)
+* [The Schedule](https://github.com/102747419/definitely-humans/wiki/The-Schedule)
 * [Process](https://github.com/102747419/definitely-humans/wiki/Process)
 * [Software](https://github.com/102747419/definitely-humans/wiki/Software)
 * [Scope](https://github.com/102747419/definitely-humans/wiki/Scope)
