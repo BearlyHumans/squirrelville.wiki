@@ -1,6 +1,7 @@
-**Introduction**
-
 * [Home](https://github.com/102747419/definitely-humans/wiki)
+
+**Organisation**
+
 * [Team](https://github.com/102747419/definitely-humans/wiki/Team)
 * [Target Audience](https://github.com/102747419/definitely-humans/wiki/Target-Audience)
 * [Platform](https://github.com/102747419/definitely-humans/wiki/Platform)
