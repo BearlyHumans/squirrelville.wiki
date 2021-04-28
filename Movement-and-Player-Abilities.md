@@ -5,7 +5,7 @@ The player has many movement techniques to provide them with an enjoyable experi
 ### Nimble
 
 **Food:** 0-10 pieces  
-**Abilities:** Walk, sprint, jump, climb, glide
+**Abilities:** Walk, sprint, jump, climb, glide, squeak
 
 This will be active while the player is surveying and scoping the area, and provides players with the most vertical movement options to accommodate this.
 
@@ -14,7 +14,7 @@ Each piece of food the player eats while in this form will cause them to move ma
 ### Ball
 
 **Food:** 10 pieces  
-**Abilities:** Roll, kick boost
+**Abilities:** Roll, kick boost,squeak
 
 The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food.
 
@@ -23,7 +23,7 @@ The player's movement here will be heavily reliant on using the shape of the wor
 References:
 * https://youtu.be/iv2C8qpD45w?t=320
 
-## Individual movement design: Nimble Form
+## Individual movement and ability design: Nimble Form
 
 ### Walking
 
@@ -55,11 +55,17 @@ The squirrel's movement will need to be very smooth, meaning we need to make dif
 
 The player will be able to initiate a glide from any spot higher than a flat plane, encouraging frequent use of this movement ability. 
 
+### Squeaking
+
+On pressing the squeak button, the squirrel will squeak and attract attention to themselves. This will send nearby humans automatically into an 'alert' state and will react based on their own specific behaviour. On holding and releasing the button, the squirrel will **bark**, with a wider radius of effect, and a comedically aggressive sound.
+
+This can be used in a variety of ways, systems-wise being a tool to manipulate humans to get them to move around, but can also be used as a tool for player expression and humour.
+
 ## Individual movement design: Ball Form
 
 ### Roll
 
-While in ball form, walking and sprinting is replaced with rolling. This will function as is expected based on natural physics, with the player's speed being based on their current momentum, allowing for exponential speed (to a limit). 
+While in ball form, walking and sprinting is replaced with rolling. This will function as is expected based on natural physics, with the player's speed being based on their current momentum, allowing for exponential speed (to a limit). The player movement will be very loud, and any human in a large radius will become aware of the player's position and will follow the player.
 
 Crashing head-on into an object will stop the player, and set their momentum to 0. If they bump into a smaller object that can be slid off, like a small tree, then their momentum will be slightly lowered, but will slide past it and continue moving.
 
@@ -70,6 +76,10 @@ The aim is to reward clever positioning and movement, and create an exciting mom
 The kick boost will be activated with the sprint button, and will function quite similarly to the dash tied to the sprint, including having the same cooldown system. 
 
 The kick boost will allow the player to give themselves a small boost of speed if they are struggling to use the level in a good way. This will give players a similar experience, and make them feel they have more agency in their movement with such a contrast to their previous moveset in Nimble Form
+
+### Squeak
+
+The squeak while in ball form no longer serves any impactful systems purpose, but will have modified audio to sound more gargled, and exaggerate the fatness of the squirrel, allowing players to still use humour while in ball form.
 
 ## State graph
 
