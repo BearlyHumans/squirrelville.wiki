@@ -1,4 +1,4 @@
-* [Home](https://github.com/102747419/definitely-humans/wiki)
+### [Home](https://github.com/102747419/definitely-humans/wiki)
 
 **Organisation**
 
