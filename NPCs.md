@@ -1,6 +1,6 @@
 ## Behaviours
 
-Various humans will exist and will act as an obstacle to the squirrel in their mission to steal food. They will have unique behaviours depending on location, described in their respective level outlines.
+Humans will exist and act as an obstacle to the squirrel in their mission to steal food. They will have unique behaviours depending on location, described in their respective level outlines.
 
 More consistently, all humans will have:
 
