@@ -2,7 +2,7 @@
 Running should feel smooth and fast. It is important that the running animation loops smoothly and feels fluid for the player. 
 
 ## Jumping animation
-When squirrels jump they spread their arms out in preparation to grab what is in front of them. When landing they land on their front legs first.
+When jumping our squirrel should spread its arms out in preparation to grab what is in front. When landing it should land on its front legs first.
 
 ## Tail animation
 The tail should drag behind the player. It shouldn't straighten itself when the squirrel stops moving, nor should it cut corners when the squirrel turns (just like a snake's body).
