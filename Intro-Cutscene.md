@@ -1,4 +1,4 @@
-##Story beats: 
+## Story beats:
 1.	It is winter - the first scene opens showing the outside of a large tree, with the word “Squirrelville” engraved above a large opening.
 2.	Inside of the tree lies a large colony of squirrels, and they are all sleeping after collecting their food for the winter.
 3.	Our squirrel is hungry, and he sneakily climbs over to the food stash, stealing an acorn from inside a large pile.
@@ -6,7 +6,7 @@
 5.	Cut to the outside of the tree where all the acorns, and the squirrels, shoot out of the opening and fall into a nearby lake. 
 6.	All of the squirrels are furious and are barking - their food stash is destroyed, and they banish our squirrel from Squirrelville.
 7.	After being yelled at, our squirrel is afraid, and he runs away into the forest. 
-8.        Our squirrel struggles to find food in the forest.
+8. 
 9.	All hope is lost and our squirrel treads through the wintery snow all alone and with nowhere to go.
 10.	Just as all hope is lost, our squirrel finds an acorn buried in the snow, he picks it up and then spots another one in front, and then another one!
 11.	Our squirrel follows the acorns one by one, and they lead him to a wooden crate full of them.
