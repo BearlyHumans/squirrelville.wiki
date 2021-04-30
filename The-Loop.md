@@ -2,7 +2,7 @@
 
 The primary loop of Squirrelville is focused on achieving our goal of making the player feel like a squirrel. This means the player will always be toying with their movement abilities and analysing the world around them to create openings and opportunities to steal food through this.
 
-`INSERT PITCH MOVEMENT PICTURES`
+![Movement](https://user-images.githubusercontent.com/72909556/116685437-b1342b80-a9f5-11eb-907d-ca52601facbc.png)
 
 While in squirrel  form, this will be made up of the player choosing to walk, sprint, jump, climb, and glide. In ball form, players need to use the world to gain momentum, with a kick boost for moving between different 'ramps' and for those that are struggling with this. These will be made engaging by creating levels that encourage skillful use of these abilities, and allow the player to move faster because of their own skill and mastery, rather than being dictated by the design.
 
