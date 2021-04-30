@@ -14,4 +14,4 @@ Unity assets:
 * https://assetstore.unity.com/packages/tools/animation/tail-animator-121819
 
 ## Ball animation
-The ball should roll smoothly and squash and stretch should be applied where it touches the ground. The limbs should slightly stick out and move with ragdoll physics. The tail should flow fluidly with the rotation of the ball. 
+The ball should roll smoothly and squash and stretch should be applied where it touches the ground. The limbs should slightly stick out and move with ragdoll physics. The tail should follow the rotation of the ball as a secondary movement. 
