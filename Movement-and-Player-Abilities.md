@@ -14,7 +14,7 @@ Each piece of food the player eats while in this form will cause them to move ma
 ### Ball
 
 **Food:** 10 pieces  
-**Abilities:** Roll, kick boost,squeak
+**Abilities:** Roll, kick boost, gargled squeak
 
 The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food.
 
@@ -77,9 +77,9 @@ The kick boost will be activated with the sprint button, and will function quite
 
 The kick boost will allow the player to give themselves a small boost of speed if they are struggling to use the level in a good way. This will give players a similar experience, and make them feel they have more agency in their movement with such a contrast to their previous moveset in Nimble Form
 
-### Squeak
+### Gargled squeak
 
-The squeak while in ball form no longer serves any impactful systems purpose, but will have modified audio to sound more gargled, and exaggerate the fatness of the squirrel, allowing players to still use humour while in ball form.
+The squeak while in ball form no longer serves any impactful systems purpose as the player is almost always making noise by moving, but will have modified audio to sound more gargled, and exaggerate the fatness of the squirrel allowing players to still use humour while in ball form.
 
 ## State graph
 
