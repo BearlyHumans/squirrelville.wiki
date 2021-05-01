@@ -23,6 +23,3 @@ The intro cutscene will play at the beginning of the game, forming an animated s
 19.	Our squirrel spits all the acorns out in front of the king. 
 20.	The king’s mood instantly changes - he sees the food as an offering from our squirrel and starts to chuckle.
 21.	 He opens his minifridge and it is filled with human food, everything inside glows with the fridge light.
-22.	
-23.	
-24.
