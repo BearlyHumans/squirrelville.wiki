@@ -43,7 +43,7 @@
 **User Interface**
 
 * [Main Menu](https://github.com/102747419/definitely-humans/wiki/Main-Menu)
-* [Settings](https://github.com/102747419/definitely-humans/wiki/Settings)
+* [Options](https://github.com/102747419/definitely-humans/wiki/Options)
 * [Pause](https://github.com/102747419/definitely-humans/wiki/Pause)
 * [In Game](https://github.com/102747419/definitely-humans/wiki/In-Game)
 
