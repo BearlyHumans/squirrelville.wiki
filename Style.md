@@ -13,11 +13,11 @@ Example:
 
 ![toon shader](https://user-images.githubusercontent.com/72909556/116774975-8accc980-aaa3-11eb-9255-fbb5c5fff378.JPG)
 
-Asset:
-
-* https://assetstore.unity.com/packages/vfx/shaders/flat-kit-toon-shading-and-water-143368
 
 ## Colour Scheme 
 Since the game will be set in Australia, we need to ensure that the colour scheme matches this location. We looked at Australian kids animation Blinky Bill for inspiration.
 
 Example:
+
+![blinky bill](https://user-images.githubusercontent.com/72909556/116775042-e4cd8f00-aaa3-11eb-8746-b57931d27b2d.jpg)
+
