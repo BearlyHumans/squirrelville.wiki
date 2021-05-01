@@ -6,9 +6,13 @@ The camera will use a third-person perspective and will attempt to avoid large o
 
 While outdoors, the camera will be slightly more zoomed out to give the squirrel a wide field of view. The player should feel comfortable while outdoors as this is where squirrels thrive. The camera will follow an egg-shaped axis to assist with horizontal jumps if the player requires, [for example here in Super Mario Odyssey](https://youtu.be/zT9Q5OHx0s8?t=1654) 
 
+![Far camera](https://user-images.githubusercontent.com/48305155/116772774-79c88c00-aa94-11eb-8768-db06dbc1b5ed.png)
+
 ## Indoors
 
 While indoors, the camera will be positioned closer to the squirrel to make the squirrel feel small and the area feel unknown and unsafe.
+
+![Close camera](https://user-images.githubusercontent.com/48305155/116771428-9bbf1000-aa8e-11eb-96db-81427f4f9409.png)
 
 ## Itemized Requirements:
 - Camera follows player at a fixed rate (no acceleration for player movement)
