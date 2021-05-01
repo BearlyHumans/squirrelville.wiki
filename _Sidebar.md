@@ -30,6 +30,9 @@
 
 * [Zone 1: The Suburb](https://github.com/102747419/definitely-humans/wiki/Zone-1:-The-Suburb)
 
+**Aesthetics**
+* [Style](https://github.com/102747419/definitely-humans/wiki/Style)
+
 **Animation**
 
 * [Squirrel](https://github.com/102747419/definitely-humans/wiki/Squirrel-Animation)
