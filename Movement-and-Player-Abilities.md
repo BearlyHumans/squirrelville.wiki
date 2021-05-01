@@ -16,7 +16,7 @@ Each piece of food the player eats while in this form will cause them to move ma
 **Food:** 10 pieces  
 **Abilities:** Roll, kick boost, gargled squeak
 
-The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food.
+The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food. As they roll they will make a lot of noise, and alert all nearby humans to chase, accentuating this excitement.
 
 The player's movement here will be heavily reliant on using the shape of the world to gain momentum. Kick boost will give the player a boost to reach these high speeds, but won't be able to take them as far as smart use of the world will.
 
