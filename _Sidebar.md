@@ -20,7 +20,7 @@
 
 * [Design Pillars](https://github.com/102747419/definitely-humans/wiki/Design-Pillars)
 * [The Loop](https://github.com/102747419/definitely-humans/wiki/The-Loop)
-* [Movement](https://github.com/102747419/definitely-humans/wiki/Movement)
+* [Movement](https://github.com/102747419/definitely-humans/wiki/Movement-and-Player-Abilities)
 * [Camera](https://github.com/102747419/definitely-humans/wiki/Camera)
 * [Controls](https://github.com/102747419/definitely-humans/wiki/Controls)
 * [NPCs](https://github.com/102747419/definitely-humans/wiki/NPCs)
