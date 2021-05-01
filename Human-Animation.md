@@ -8,4 +8,4 @@ Humans will all share the same walk animation. This will be a standard walk loop
 When the player is stealing food or being loud in ball form, humans will chase the player in an attempt to get their food back. This will be a more fast-paced movement that will loop until the player is out of range. 
 
 ## Catching
-When the human catches the player and takes their food an animation will play. We intend to make these different and whacky, such as grabbing the squirrel in ball form and bouncing them on the ground. 
+When the human catches the player and takes their food an range of random animations will play. We intend to make these different and whacky, such as grabbing the squirrel in ball form and bouncing them on the ground. 
