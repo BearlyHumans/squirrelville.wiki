@@ -32,6 +32,7 @@
 **Animation**
 
 * [Squirrel](https://github.com/102747419/definitely-humans/wiki/Squirrel-Animation)
+* [Koala](https://github.com/102747419/definitely-humans/wiki/Koala-Animation)
 
 **User Interface**
 
