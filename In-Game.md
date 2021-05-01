@@ -10,4 +10,4 @@ since our map will be small and easy to navigate, we do not need a mini-map or m
 
 - No progress bars
 
-when the player fills the food stash, it should be something visible in-game, rather than a bar on the screen at all times. 
+when the player fills the food stash, it should be something visible in-game, rather than a bar that covers part the screen.
