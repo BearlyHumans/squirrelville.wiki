@@ -38,7 +38,7 @@
 
 * [Main Menu](https://github.com/102747419/definitely-humans/wiki/Main-Menu)
 * [Main Menu](https://github.com/102747419/definitely-humans/wiki/Main-Menu)
-* [In-Game](https://github.com/102747419/definitely-humans/wiki/In-Game)
+* [In Game](https://github.com/102747419/definitely-humans/wiki/In-Game)
 
 **Research**
 
