@@ -1,18 +1,16 @@
 The pause menu should pause, slightly darken, and slightly blur the game.
 
-###  Buttons
-- Resume
+### Resume
+* takes the player back to where they left off.
 
-takes the player back to where they left off.
-- Options
+### Options
+* takes the player to the settings screen.
 
-takes the player to the settings screen.
-- Controls 
+### Controls 
+* shows an image of the controls
 
-shows an image of the controls
-- Main menu 
-
-prompt appears Y/N. Yes takes the player to the main menu, No takes them back to the pause menu.
+### Main menu 
+* prompt appears Y/N. Yes takes the player to the main menu, No takes them back to the pause menu.
 
 Example:
 
