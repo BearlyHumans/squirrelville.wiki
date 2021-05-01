@@ -1,4 +1,4 @@
-The intro cutscene will play at the beginning of the game, forming a moving storybook-like backstory to get the player invested in the story of the squirrel. This will be prerendered, and accompanied with music and sound. Each story beat listed below will be a different shot in this sequence.
+The intro cutscene will play at the beginning of the game, forming an animated storybook-like backstory to get the player invested in the story of the squirrel. This will be prerendered, and accompanied with music and sound. Each story beat listed below will be a different shot in this sequence.
 
 ## Story Beats
 1.	It is winter - the first scene opens showing the outside of a large tree, with the word “Squirrelville” engraved above a large opening.
