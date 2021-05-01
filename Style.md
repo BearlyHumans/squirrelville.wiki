@@ -1,0 +1,17 @@
+## Low Poly 
+Everything found within the game will have a minimalistic look to it. The style we are going for is Low Poly, meaning everything in the world has enough polygons to be recognisable, but not enough to make it detailed. This style is used by many popular games, such as Untitled Goose Game, which is one of our inspirations.
+
+Example:
+
+
+## Toon Shaders 
+To ensure that everything looks consistent we will apply the same shaders to all the models in the world. If we require an item to stand out, such as the food, we can apply a different shader to it so that it is more easily visible. 
+
+Example:
+
+Asset:
+
+## Colour Scheme 
+Since the game will be set in Australia, we need to ensure that the colour scheme matches this location. We looked at Australian kids animation Blinky Bill for inspiration.
+
+Example:
