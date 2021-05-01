@@ -37,6 +37,7 @@
 **User Interface**
 
 * [Main Menu](https://github.com/102747419/definitely-humans/wiki/Main-Menu)
+* [Settings](https://github.com/102747419/definitely-humans/wiki/Settings)
 
 **Research**
 
