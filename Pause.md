@@ -1,13 +1,13 @@
 # Buttons
-- resume
+- Resume
 
 takes the player back to where they left off.
-- options
+- Options
 
 takes the player to the settings screen.
-- controls 
+- Controls 
 
 shows an image of the controls
-- main menu 
+- Main menu 
 
 prompt appears Y/N. Yes takes the player to the main menu, No takes them back to the pause menu.
