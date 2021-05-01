@@ -1,6 +1,6 @@
 To assist with our style we will purchase assets from the unity asset store and apply them to our game.
 
-Here are some examples of the assets we intent to use: 
+Here are some examples of the assets we intend to use: 
 
 ### Grass
 * https://assetstore.unity.com/packages/vfx/shaders/brute-force-grass-shader-192388
