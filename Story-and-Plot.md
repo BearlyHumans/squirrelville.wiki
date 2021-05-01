@@ -1,6 +1,6 @@
 _YOU, a cheeky Texan squirrel find a crate full of food just lying around, so you hop in and eat it all!_
 
-_Problem is, the crate was headed for Australia, and belongs to a mean group of Koalas led by King Koala, and you quickly find yourself indebted to them to return the missing food._
+_Problem is, the crate was headed for Australia, and belongs to a mean group of Koalas led by Koala King, and you quickly find yourself indebted to them to return the missing food._
 
 _They show you a nearby town to get this food -- with no other choice, you agree to help them._
 
