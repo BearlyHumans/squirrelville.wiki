@@ -1,6 +1,6 @@
 The pause menu should pause, slightly darken, and slightly blur the game.
 
-# Buttons
+###  Buttons
 - Resume
 
 takes the player back to where they left off.
