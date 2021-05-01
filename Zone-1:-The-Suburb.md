@@ -7,7 +7,9 @@ If a player attempts to escape the edges of the world, onlooking koalas will boo
 # Zone 1 Overview
 ## _The Park, The Playground, Neighborhood, House 1 and House 2_
 
-`insert map of whole area`
+![Zone 1 map](https://user-images.githubusercontent.com/48305155/116771348-12a7d900-aa8e-11eb-99a7-510ab59fe876.png)
+
+![Zone 1 height map](https://user-images.githubusercontent.com/48305155/116773548-2efd4300-aa99-11eb-946e-772780a858cc.png)
 
 ### What is the purpose of this zone?
 
@@ -22,7 +24,7 @@ _What does this mean?_
 
 _What does this mean?_
 
-* Not too many huge options for players, we want to make sure they don’t get lose or overwhelmed
+* Not too many huge options for players, we want to make sure they don’t get lost or overwhelmed
 * We want to have a clear defined path that they can take if less experienced
 * Have safety nets in place if players do fall through cracks
 
@@ -31,14 +33,14 @@ _What does this mean?_
 _What does this mean?_
 
 * To give players opportunities for self-expression and to be silly
-* To not be boring for more experienced players; give them chances to pull off more advanced maneuvers through levels rather than the critical path through utilisation of both the level and their own moveset
+* To not be boring for more experienced players; give them chances to pull off more advanced maneuvers through levels to take paths other than the critical path through utilisation of both the level and their own moveset
 
 
 ***
 
 # Zone 1 - Area 1: The Park
 
-`Insert map of area`
+![Park map](https://user-images.githubusercontent.com/48305155/116773521-0117fe80-aa99-11eb-9bae-7304d08d505e.png)
 
 ### What is the purpose of this area?
 
@@ -57,9 +59,9 @@ In the park there will be various humans going about their daily routines, with 
 **Roaming**
 * These humans will be walking and running around the park, and will ignore the player unless they climb on them
 
-### Area Description
+### Layout / Critical Path
 
-`insert pathing map`
+![park critical path map](https://user-images.githubusercontent.com/48305155/116773518-f78e9680-aa98-11eb-8b1f-509761a07c62.png)
 
 The player will enter from the bottom of the level after leaving koala king, and will be presented with a lot of information. There are a number of guards in place to ensure that most players will at least see the picnicking humans, like the layout of the trees, the line of sight between the close piece of food, and the massive tree at the top left corner of the park.
 
@@ -67,11 +69,13 @@ The humans will have (technically) infinite pieces of food coming from a picnic 
 
 This will teach the player that humans can be friendly, but actively encroaching on their property will anger them. 
 
-Players will also be in this area a lot throughout the entire game to enter later areas, and the giant tree in the corner will provide players quite a decent shortcut to those areas if observant enough. `not necessary if using stumps now`
+Players will also be in this area a lot throughout the entire game to enter later areas, and the giant tree in the corner will provide players quite a decent shortcut to those areas if observant enough.
+
+A stump in the path entering the playground will give players a good central spot to deposit food before making the trek up the hill into The Neighbourhood.
 
 # Zone 1 - Area 2: The Playground
 
-`insert map`
+![playground map](https://user-images.githubusercontent.com/48305155/116772540-1be77480-aa93-11eb-9d0c-81912b9ac7bf.png)
 
 ### What is the purpose of this area?
 
@@ -83,9 +87,9 @@ There will be one human here, but is entirely non-hostile no matter what the pla
 
 * An old man on the bench will give free food to the player when approached, with a long time between in order to avoid exploitation
 
-### Layout/critical path
+### Layout / Critical Path
 
-`insert critical path map`
+![playground critical path map](https://user-images.githubusercontent.com/48305155/116772547-2b66bd80-aa93-11eb-858f-57245c9d4814.png)
 
 Players will be entering and exiting this area from a number of different angles, namely from the north and west, so the area has a symmetrical framing and pathing from either.
 
@@ -93,8 +97,33 @@ They are visually encouraged to follow the road around the playground, but going
 
 Players will most likely spend little time here, but the old person on the bench will make this area more memorable, allowing players to form an emotional attachment to them and this area.
 
-# Zone 1 - Area 3: House 1
-`insert map`
+# Zone 1 - Area 3: The Neighbourhood
+
+![neighbourhood map](https://user-images.githubusercontent.com/48305155/116772572-56e9a800-aa93-11eb-9ed9-abee764e48af.png)
+
+### What is the purpose of this area?
+
+The neighbourhood is designed to feel like a climactic test of the player's mastery of their abilities in this quasi-tutorial zone. The area itself will be on top of a tall hill, framed as an intimidating landmark to allow the player to see it at all times to both orient themselves and give them a final goal to work towards, or at least a challenge if entering earlier.
+
+The player will be rewarded with a lot of food from succeeding in this area, and further rewarded with an exciting roll down the big hill they just conquered; that it is now theirs.
+
+### General AI Outline
+
+* There will be no humans here other than the humans tied to the houses, and roaming humans will not enter this area -- we want this area to have a different atmosphere to the safety of the park and playground, and humans aren't going to be as welcoming here
+
+### Layout / Critical Path 
+
+![neighbourhood critical path map](https://user-images.githubusercontent.com/48305155/116772588-7254b300-aa93-11eb-96b6-cdc45d93db11.png)
+
+Ideally we want the player to move into House #1 first, so if the player enters from either the critical path bottom or side path from the left, the framing will push them towards that first i.e. the water from the fountain drawing the eye towards that house, and the placement of House #2 and the locked house creating a symmetrical frame directly towards it -- however, the order does not strictly matter. Upon leaving either house, the other will be the first thing the player sees, drawing them in. 
+
+Once the player wants to leave, the placement of the area allows them to roll any direction down the hill and end up on their way towards Koala King, encouraging experimentation and freedom.
+
+The stump above the fountain outside will give players a convenient spot to deposit food from either house before entering, and being positioned further away from the edge of the hill will increase tension when players make their final escape when returning to Koala King.
+
+# Zone 1 - Area 4: House 1
+
+![house 1 map](https://user-images.githubusercontent.com/48305155/116772633-bf388980-aa93-11eb-847f-f1484a033d4e.png)
 
 ### What is the purpose of this area?
 
@@ -109,11 +138,11 @@ However, the challenge of this house will come into play when the owner comes in
 * The human will be under their car no matter what until the player reaches the study
 * Once the player reaches the study, the human will patrol from the kitchen to the bedroom, and repeat this loop unless having spotted the player
 
-### Layout/critical path
+### Layout / Critical Path
 
-`insert critical path map`
+![house 1 critical path map](https://user-images.githubusercontent.com/48305155/116772644-ceb7d280-aa93-11eb-810c-99cb5feeb8ca.png)
 
-Players will have a number of easy entrances -- the garage, the front door, a front window and a back window will all be wide open with no one there. Food will be visible from all of these areas, giving the player a direction.
+Players will have a number of easy entrances: the garage, the front door, a front window, and a back window will all be wide open with no one there. Food will be visible from all of these areas, giving the player a direction.
 
 No matter where they start, they will end up in the kitchen while needing more food, which is placed in a way that will naturally get them to a higher elevation, giving them line of sight to both the study, where the last pieces of food will likely be, and also the garage. 
 
@@ -121,6 +150,6 @@ Once the player enters the study, the woman will get up and begin roaming the ho
 
 The woman will enter the bedroom periodically, which will give the player time to get their final pieces of food.
 
-The house’s shape will then allow for an exciting, high-speed escape, back through the front door, bedroom window or garage door
+The house’s shape will then allow for an exciting, high-speed escape, back through the front door, bedroom window or garage door.
 
 
