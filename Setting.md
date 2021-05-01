@@ -1,4 +1,4 @@
-Our game will be set in a small Australian town surrounded by an Australian forest. We can use our surroundings as inspiration.
+Our game will be set in a small Australian town surrounded by the Australian outback. We can use our surroundings as inspiration.
 
 Examples:
 
