@@ -83,7 +83,7 @@ The squeak while in ball form no longer serves any impactful systems purpose as 
 
 ## State graph
 
-_[state graph goes here]_
+![Squirrel movement state graph](https://user-images.githubusercontent.com/48305155/116771338-e3916780-aa8d-11eb-9702-effc97d3ec0d.png)
 
 ## Fast Travel
 
