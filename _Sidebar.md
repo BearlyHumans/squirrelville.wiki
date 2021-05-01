@@ -32,6 +32,7 @@
 
 **Aesthetics**
 * [Style](https://github.com/102747419/definitely-humans/wiki/Style)
+* [Setting](https://github.com/102747419/definitely-humans/wiki/Setting)
 * [Assets](https://github.com/102747419/definitely-humans/wiki/Assets)
 
 **Animation**
