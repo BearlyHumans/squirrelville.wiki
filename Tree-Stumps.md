@@ -1,0 +1,3 @@
+To allow players as little downtime as possible and limit the amount of time they need to spend going between food stockpiles, the world will have a number of interconnected tree stumps which the player can use to deposit their currently held food, as well as eat the currently stored food to return to Koala King.
+
+This allows specific instances within areas to be designed with a more focused scope of what the player's status is, and more easily treat them as segmented levels to create exciting moments and experiences.  
