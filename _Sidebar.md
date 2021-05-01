@@ -30,7 +30,7 @@
 
 * [Zone 1: The Suburb](https://github.com/102747419/definitely-humans/wiki/Zone-1:-The-Suburb)
 
-**Aesthetics**
+**Aesthetic**
 * [Style](https://github.com/102747419/definitely-humans/wiki/Style)
 * [Setting](https://github.com/102747419/definitely-humans/wiki/Setting)
 * [Assets](https://github.com/102747419/definitely-humans/wiki/Assets)
