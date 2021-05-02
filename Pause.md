@@ -14,4 +14,4 @@ The pause menu should pause, slightly darken, and slightly blur the game.
 
 Example:
 
-![Pause Menu layout](https://user-images.githubusercontent.com/72909556/116776032-e00bd980-aaa9-11eb-8249-4c2988c0f421.png)
+![Pause Menu layout](https://user-images.githubusercontent.com/72909556/116813168-cba50b00-ab95-11eb-9dad-3894242bd749.png)
