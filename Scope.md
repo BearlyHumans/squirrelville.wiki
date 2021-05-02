@@ -23,10 +23,4 @@
 
 ## Not within scope
 
-**Free roam**: While the game will have an open world to explore, it will not be completely free rein and there will be slight direction towards the next goal.
-
-**Multiple environments**: The game will take place in a neighbourhood setting that consists of a park and small town and there will not be a wide variety of locations.
-
-**Local multiplayer**: This game will be single-player only.
-
-**Multiple playable characters**: The player will play as a squirrel for the entire game.
+**Multiple zones**: The game is designed to take place over three large zones: The Suburb, The Farm, and The Supermarket. However, due to time restraints we will focus on perfecting The Suburb, and if time permits we will develop the others.
