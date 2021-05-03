@@ -2,6 +2,8 @@
 
 this will appear when the player is exiting the game, overriding a save, or exiting to the Main Menu. It should appear in the centre of the screen with the previous screen in the background. The screen behind should have a dark filter on top so it is easier to see the Y/N prompt. The transition of the prompt appearing should be instant. 
 
+- on this particular prompt, the selected option should be underlined, making it extra clear which of the two is selected.
+
 _It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save_
 
 Example:
