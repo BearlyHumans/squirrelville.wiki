@@ -1,5 +1,5 @@
 # Pause Menu
-The pause menu should pause, slightly darken, and slightly blur the game.
+The pause menu should pause, slightly darken, and slightly blur the gameplay screen.
 
 Example:
 
