@@ -10,14 +10,11 @@ The Main Menu should be simple and easy to navigate.
 Example:
 ![menu layout](https://user-images.githubusercontent.com/72909556/116775787-48f25200-aaa8-11eb-8b3b-4b60ea635d3c.png)
 
-
-### Transitions:
-When a button is pressed the next page should appear by a swipe transition.
-
 ### Buttons:
 **Begin**
 
 this button will take the player to the "start game" screen.
+- Transition: 
 
 **Options**
 
