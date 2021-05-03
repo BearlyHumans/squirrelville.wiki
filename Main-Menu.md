@@ -4,11 +4,11 @@ The Main Menu should be simple and easy to navigate.
 - (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
 ### Features:
-1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #FFFFFF (White).
+1. When hovering over a button, the text should enlarge by roughly 10% and the colour should change to #FFFFFF (White).
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
 
 Example:
-![menu layout](https://user-images.githubusercontent.com/72909556/116873143-81399200-ac5a-11eb-81c8-99e3b3425d2c.png)
+![menu layout](https://user-images.githubusercontent.com/72909556/116874581-e2fafb80-ac5c-11eb-9f79-b0333f90a21f.png)
 (3840 × 2160 px)
 
 ### Buttons:
