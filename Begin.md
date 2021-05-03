@@ -7,9 +7,10 @@ This is the screen that allows the player to resume their game - or override the
 
 ### Buttons:
 
-Resume Game
-this function only appears if the player is returning back to the game. 
+**Resume Game**
+1. this function only appears if the player is returning back to the game. 
+2. when pressed it should return the player directly back to where they left off in the game. 
 
-New Game
+**New Game**
 1. if this is being pressed for the first time, this function plays the intro cut-scene and afterwards puts the player into the game.
 2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save. 
