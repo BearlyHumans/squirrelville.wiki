@@ -49,6 +49,7 @@
 * [Options](https://github.com/102747419/definitely-humans/wiki/Options)
 * [Pause](https://github.com/102747419/definitely-humans/wiki/Pause)
 * [In Game](https://github.com/102747419/definitely-humans/wiki/In-Game)
+* [Y/N Prompt](https://github.com/102747419/definitely-humans/wiki/Y/N-Prompt)
 
 **Research**
 
