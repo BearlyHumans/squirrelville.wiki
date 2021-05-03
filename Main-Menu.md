@@ -28,6 +28,8 @@ this will play the credits rolling animation (rolling text showing everyone's na
 
 this will prompt the player if they would like to leave the game Y/N. If yes is pressed the game will exit. If no is pressed it will take the player back to the main menu.
 
+--------------------------------------------------------------------------------------------------------------------
+
 If time permits, we would like to add animations to the squirrel on the main menu screen. These could include: 
 - running around the sign 
 - sleeping
