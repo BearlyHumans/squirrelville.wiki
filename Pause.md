@@ -1,6 +1,8 @@
 # Pause Menu
 The pause menu should pause, slightly darken, and slightly blur the gameplay screen.
 
+- (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
+
 Example:
 
 ![Pause Menu layout](https://user-images.githubusercontent.com/72909556/116813168-cba50b00-ab95-11eb-9dad-3894242bd749.png)
