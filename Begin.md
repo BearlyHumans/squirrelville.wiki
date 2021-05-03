@@ -6,7 +6,7 @@ This is the screen that allows the player to resume their game - or override the
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
 
 Example:
-![begin screen layout](https://user-images.githubusercontent.com/72909556/116876477-e3e15c80-ac5f-11eb-8ecc-555fc8ff2552.png)
+![begin screen layout](https://user-images.githubusercontent.com/72909556/116877719-a4b40b00-ac61-11eb-9019-2921944e64f1.png)
 (3840 x 2160 px)
 
 ### Buttons:
