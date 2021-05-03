@@ -10,7 +10,7 @@ The pause menu should pause, slightly darken, and slightly blur the gameplay scr
 
 Example:
 
-![Pause Menu layout](https://user-images.githubusercontent.com/72909556/116813168-cba50b00-ab95-11eb-9dad-3894242bd749.png)
+![Pause Menu layout](https://user-images.githubusercontent.com/72909556/116874589-e7271900-ac5c-11eb-81e5-da8cf3ec8f5c.png)
 (3840 × 2160 px)
 
 ### Buttons:
