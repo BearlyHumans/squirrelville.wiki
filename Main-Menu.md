@@ -17,6 +17,7 @@ this button will take the player to the "start game" screen.
 
 **Transition:**
 
+when pressed the screen should pan to the right, displaying the 'Begin Screen'.
 **Options**
 
 this will take the players to the options screen.
