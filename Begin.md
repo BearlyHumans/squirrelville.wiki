@@ -9,8 +9,8 @@ This is the screen that allows the player to resume their game - or override the
 
 **Resume Game**
 1. this function only appears if the player is returning back to the game. 
-2. when pressed it should return the player directly back to where they left off last time they exited the game. 
+2. when pressed it should return the player directly back to where they left off last time they exited the game. There will be no transition for this unless there is a long loading time. Which in that case we will design a simple loading screen.
 
 **New Game**
-1. if this is being pressed for the first time, this function plays the intro cut-scene and afterwards puts the player into the game.
+1. if this is being pressed for the first time, this function transtions the screen to the RIGHT, and plays the intro cut-scene - putting the player into the game.
 2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save. 
