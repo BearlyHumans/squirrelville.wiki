@@ -8,7 +8,7 @@ The Main Menu should be simple and easy to navigate.
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
 
 Example:
-![menu layout](https://user-images.githubusercontent.com/72909556/116775787-48f25200-aaa8-11eb-8b3b-4b60ea635d3c.png)
+![menu layout](https://user-images.githubusercontent.com/72909556/116873143-81399200-ac5a-11eb-81c8-99e3b3425d2c.png)
 
 ### Buttons:
 
