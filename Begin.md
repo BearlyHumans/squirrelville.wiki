@@ -13,4 +13,4 @@ This is the screen that allows the player to resume their game - or override the
 
 **New Game**
 1. if this is being pressed for the first time, this function transtions the screen to the RIGHT, and plays the intro cut-scene - putting the player into the game.
-2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save. 
+2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. The transition for this button will be an instant pop up of the Y/N prompt, with the Begin screen still in the background. _(It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save) _
