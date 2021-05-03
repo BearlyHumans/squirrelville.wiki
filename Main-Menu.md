@@ -10,17 +10,15 @@ The Main Menu should be simple and easy to navigate.
 Example:
 ![menu layout](https://user-images.githubusercontent.com/72909556/116775787-48f25200-aaa8-11eb-8b3b-4b60ea635d3c.png)
 
-## Buttons:
-### Begin
+### Buttons:
 
-this button will take the player to the "start game" screen.
+**Begin**
 
-**Transition:**
+this button will take the player to the "Begin" screen, where they can resume or start a new game.
 
-when pressed the screen should pan to the right, displaying the 'Begin Screen'.
 **Options**
 
-this will take the players to the options screen.
+this will take the players to the "Options" screen, where they can adjust the settings.
 
 **Credits**
 
