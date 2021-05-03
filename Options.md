@@ -27,4 +27,6 @@ changes the resolution to suit most monitors and TV's, and saves the setting the
 
 **Back**
 
-takes the player back to the pause menu or the main menu screen (depending on where they came from). If the player came from the Main Menu, the transition for this button will be a camera pan to the RIGHT of the screen (example below). If the player came from the Pause Menu, the transition for this button will be an instant fade back to the Pause Menu.
+takes the player back to the pause menu or the main menu screen (depending on where they came from). 
+- If the player came from the Main Menu, the transition for this button will be a camera pan to the RIGHT of the screen (example below). 
+- If the player came from the Pause Menu, the transition for this button will be an instant fade back to the Pause Menu.
