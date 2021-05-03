@@ -14,7 +14,7 @@ Example:
 ### Begin
 
 this button will take the player to the "start game" screen.
-**Transition: **
+**Transition:**
 
 **Options**
 
