@@ -9,6 +9,7 @@ The Main Menu should be simple and easy to navigate.
 
 Example:
 ![menu layout](https://user-images.githubusercontent.com/72909556/116873143-81399200-ac5a-11eb-81c8-99e3b3425d2c.png)
+(3840 × 2160 px)
 
 ### Buttons:
 
