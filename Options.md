@@ -9,7 +9,8 @@ The options should be simple and easy to navigate, with some basic settings that
 
 
 Example:
-![options layout](https://user-images.githubusercontent.com/72909556/116867112-d8863500-ac4f-11eb-92e9-2d88387c4f5d.png)
+![options layout](https://user-images.githubusercontent.com/72909556/116873431-045ae800-ac5b-11eb-9cae-ba59ce5b3abd.png)
+(3840 × 2160 px)
 
 ### Buttons: 
 
