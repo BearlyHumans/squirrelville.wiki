@@ -3,6 +3,11 @@ The pause menu should pause, slightly darken, and slightly blur the gameplay scr
 
 - (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
+### Features:
+1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #000000 (Black).
+2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
+
+
 Example:
 
 ![Pause Menu layout](https://user-images.githubusercontent.com/72909556/116813168-cba50b00-ab95-11eb-9dad-3894242bd749.png)
