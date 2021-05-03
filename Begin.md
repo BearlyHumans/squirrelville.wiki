@@ -13,7 +13,7 @@ Example:
 
 **Resume Game**
 1. this function only appears if the player is returning back to the game. 
-2. when pressed it should return the player directly back to where they left off last time they exited the game. There will be no transition for this unless there is a long loading time. Which in that case we will design a simple loading screen.
+2. when pressed it should return the player directly back to where they left off last time they exited the game. The transition for this will be a dip top black, returning the player to the game.
 
 **New Game**
 1. if this is being pressed for the first time, the screen will transition to black and the intro cut-scene will play - putting the player into the game.
