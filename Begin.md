@@ -24,6 +24,7 @@ _It is important that the Y/N prompt starts on 'No' in case the player is spammi
 **Back**
 1. this will take the player back to the Main menu screen. The transition for this will be a pan to the LEFT.
 
+------------------------------------------------------------------------------------------------------------------------
 
 ### Animation
 
