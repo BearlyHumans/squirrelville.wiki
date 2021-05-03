@@ -16,16 +16,16 @@ Example:
 
 **Resume**
 
-returns the player back to where they left off on the game.
+Returns the player back to where they left off on the game (No transition).
 
 **Options**
 
-takes the player to the options screen.
+this will take the players to the "Options" screen, where they can adjust the settings. The transition for this button will be an instant pop up of the Options screen. 
 
 **Controls**
 
-the controls will not be editable. This will take the player to a list of functions and and an image of the corresponding button.
+the controls will not be editable. This will take the player to a list of functions and a symbol of the corresponding button. The transition for this button will be an instant pop up of the Controls screen. 
 
 **Exit**
 
-prompt appears Y/N. 'Yes' takes the player to the "Main Menu", 'No' takes them back to the "Pause Menu".
+prompt appears Y/N. 'Yes' takes the player to the "Main Menu", 'No' takes them back to the "Pause Menu". The transition for this button will be an instant pop up of the Main Menu screen. 
