@@ -13,7 +13,7 @@ Example:
 
 **Resume Game**
 1. this function only appears if the player is returning back to the game. 
-2. when pressed it should return the player directly back to where they left off last time they exited the game. The transition for this will be a fade to black, returning the player to the game.
+2. when pressed it should return the player directly back to where they left off last time they exited the game. The transition for this will fade to black, returning the player to the game.
 
 **New Game**
 1. if this is being pressed for the first time, the screen will transition to black and the intro cut-scene will play - putting the player into the game.
