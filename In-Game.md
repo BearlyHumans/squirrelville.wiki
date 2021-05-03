@@ -1,13 +1,14 @@
+# In Game HUD
 The HUD in-game should be completely clear so there is nothing in the way of the screen. 
 
 ### No health bar 
-* instead of having a health bar we will use food as the 'health'. When the player gets caught by the humans they will lose food.
+instead of having a health bar we will use food as the 'health'. When the player gets caught by the humans they will lose food.
 
 ### No map
-* since our map will be small and easy to navigate, we do not need a mini-map or map in our game. 
+since our map will be small and easy to navigate, we do not need a mini-map or map in our game. 
 
 ### No progress bars
-* when the player fills the food stash, it should be something visible in-game, rather than a bar that covers part the screen.
+when the player fills the food stash, it should be something visible in-game, rather than a bar that covers part the screen.
 
 Example:
 
