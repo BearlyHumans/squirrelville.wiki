@@ -14,15 +14,15 @@ Example:
 
 **Begin**
 
-this button will take the player to the "Begin" screen, where they can resume or start a new game. The transition for this button will be a camera pan to the right of the screen (example below). 
+this button will take the player to the "Begin" screen, where they can resume or start a new game. The transition for this button will be a camera pan to the RIGHT of the screen (example below). 
 
 **Options**
 
-this will take the players to the "Options" screen, where they can adjust the settings. The transition for this button will be a camera pan to the left of the screen (example below). 
+this will take the players to the "Options" screen, where they can adjust the settings. The transition for this button will be a camera pan to the LEFT of the screen (example below). 
 
 **Credits**
 
-this will play the credits rolling animation (rolling text showing everyone's names on the screen and their roles on the project). The transition for this button will be a camera pan to the bottom of the screen, the camera will keep panning for the entire credits (example below). 
+this will play the credits rolling animation (rolling text showing everyone's names on the screen and their roles on the project). The transition for this button will be a camera pan to the BOTTOM of the screen, the camera will keep panning for the entire credits (example below). 
 
 **Exit**
 
