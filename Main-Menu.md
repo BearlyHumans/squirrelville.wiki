@@ -1,4 +1,5 @@
 The Main Menu should be simple and easy to navigate.
+(all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
 ### Features:
 1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #.
@@ -6,7 +7,6 @@ The Main Menu should be simple and easy to navigate.
 
 Example:
 ![menu layout](https://user-images.githubusercontent.com/72909556/116775787-48f25200-aaa8-11eb-8b3b-4b60ea635d3c.png)
-(all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
 
 ### Transitions:
