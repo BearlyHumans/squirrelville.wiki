@@ -18,10 +18,15 @@ Example:
 **New Game**
 1. if this is being pressed for the first time, the screen will transition to black and the intro cut-scene will play - putting the player into the game.
 2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. The transition for this button will be an instant pop up of the Y/N prompt, with the Begin screen still in the background. 
+_It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save_
+
 
 **Back**
 1. this will take the player back to the Main menu screen. The transition for this will be a pan to the LEFT.
 
-_It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save_
 
 ### Animation
+
+The squirrel will walk across the screen and sit down (facing the player) next to the New Game and Resume buttons. 
+
+- if the player presses the back button the screen will pan to the LEFT, and the squirrel will be back on the sign, as it was when they first launched the game.  
