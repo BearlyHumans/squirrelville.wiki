@@ -1,7 +1,10 @@
 The options should be simple and easy to navigate, with some basic settings that can be changed.
 
-### Volume Slider
-* changes the master volume, and saves the setting the next time the game is launched.
+### Music Volume
+* changes the music volume, and saves the setting the next time the game is launched.
+
+### SFX Volume
+* changes the SFX volume, and saves the setting the next time the game is launched.
 
 ### Resolution Editor
 * changes the resolution to suit most monitors and TV's, and saves the setting the next time the game is launched.
