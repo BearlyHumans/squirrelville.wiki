@@ -1,4 +1,7 @@
+# Options
 The options should be simple and easy to navigate, with some basic settings that can be changed.
+
+- (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
 Example:
 ![options layout](https://user-images.githubusercontent.com/72909556/116867112-d8863500-ac4f-11eb-92e9-2d88387c4f5d.png)
