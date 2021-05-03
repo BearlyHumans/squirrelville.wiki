@@ -11,9 +11,10 @@ Example:
 ![menu layout](https://user-images.githubusercontent.com/72909556/116775787-48f25200-aaa8-11eb-8b3b-4b60ea635d3c.png)
 
 ### Buttons:
-### Begin
+## Begin
 
 this button will take the player to the "start game" screen.
+
 **Transition:**
 
 **Options**
