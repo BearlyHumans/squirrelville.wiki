@@ -26,7 +26,7 @@ this will play the credits rolling animation (rolling text showing everyone's na
 
 **Exit**
 
-this will prompt the player if they would like to leave the game Y/N. If yes is pressed the game will exit. If no is pressed it will take the player back to the Main Menu. The transition for this button will be an instant pop up of the Y/N prompt, with the Main Menu screen stick in the background.
+this will prompt the player if they would like to leave the game Y/N. If yes is pressed the game will exit. If no is pressed it will take the player back to the Main Menu. The transition for this button will be an instant pop up of the Y/N prompt, with the Main Menu screen still in the background.
 
 
 --------------------------------------------------------------------------------------------------------------------
