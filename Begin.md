@@ -9,7 +9,7 @@ This is the screen that allows the player to resume their game - or override the
 
 **Resume Game**
 1. this function only appears if the player is returning back to the game. 
-2. when pressed it should return the player directly back to where they left off in the game. 
+2. when pressed it should return the player directly back to where they left off last time they exited the game. 
 
 **New Game**
 1. if this is being pressed for the first time, this function plays the intro cut-scene and afterwards puts the player into the game.
