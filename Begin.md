@@ -16,7 +16,9 @@ Example:
 2. when pressed it should return the player directly back to where they left off last time they exited the game. There will be no transition for this unless there is a long loading time. Which in that case we will design a simple loading screen.
 
 **New Game**
-1. if this is being pressed for the first time, this function transtions the screen to the RIGHT, and plays the intro cut-scene - putting the player into the game.
+1. if this is being pressed for the first time, the screen will transition to black and the intro cut-scene will play - putting the player into the game.
 2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. The transition for this button will be an instant pop up of the Y/N prompt, with the Begin screen still in the background. 
 
 _It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save_
+
+### Animation
