@@ -4,3 +4,12 @@ This is the screen that allows the player to resume their game - or override the
 ### Features:
 1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #FFFFFF (White).
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
+
+### Buttons:
+
+Resume Game
+this function only appears if the player is returning back to the game. 
+
+New Game
+1. if this is being pressed for the first time, this function plays the intro cut-scene and afterwards puts the player into the game.
+2. if the player has already started a game, and this is being pressed instead of "Resume Game", then a Y/N prompt appears, asking the player if they would like to override their current save. It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save. 
