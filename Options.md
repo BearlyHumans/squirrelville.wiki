@@ -4,12 +4,12 @@ The options should be simple and easy to navigate, with some basic settings that
 - (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
 ### Features:
-1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #FFFFFF (White).
+1. When hovering over a button, the text should enlarge by roughly 10% and the colour should change to #FFFFFF (White).
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
 
 
 Example:
-![options layout](https://user-images.githubusercontent.com/72909556/116873431-045ae800-ac5b-11eb-9cae-ba59ce5b3abd.png)
+![options layout](https://user-images.githubusercontent.com/72909556/116874585-e55d5580-ac5c-11eb-99c9-eab01606c71c.png)
 (3840 × 2160 px)
 
 ### Buttons: 
