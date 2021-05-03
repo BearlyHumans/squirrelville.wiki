@@ -1,11 +1,12 @@
 # Y/N Prompt
 
-this will appear when the player is exiting the game, overriding a save, or exiting to the Main Menu. It should appear in the centre of the screen with the previous screen in the background. 
+this will appear when the player is exiting the game, overriding a save, or exiting to the Main Menu. It should appear in the centre of the screen with the previous screen in the background. The screen behind should have a dark filter on top so it is easier to see the Y/N prompt. The transition of the prompt appearing should be instant. 
 
 _It is important that the Y/N prompt starts on 'No' in case the player is spamming a button and accidentally deletes there save_
 
 Example:
-
+![Y-N prompt layout](https://user-images.githubusercontent.com/72909556/116879000-6fa8b800-ac63-11eb-8ed0-6090402e4405.png)
+(3840 × 2160 px)
 
 ### Buttons:
 
