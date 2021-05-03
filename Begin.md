@@ -2,8 +2,12 @@
 This is the screen that allows the player to resume their game - or override their current save and start a new game. We decided to not have a multiple save function for the scale of this project, as this is something we can always implement later.
 
 ### Features:
-1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #FFFFFF (White).
+1. When hovering over a button, the text should enlarge by roughly 10% and the colour should change to #FFFFFF (White).
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
+
+Example:
+![begin screen layout](https://user-images.githubusercontent.com/72909556/116876477-e3e15c80-ac5f-11eb-8ecc-555fc8ff2552.png)
+(3840 x 2160 px)
 
 ### Buttons:
 
