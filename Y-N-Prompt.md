@@ -13,4 +13,4 @@ if the player presses yes, it should instantly close the Y/N prompt and confirm 
 
 **No**
 
-if the player presses yes, it should instantly close the Y/N prompt and decline the action.
+if the player presses no, it should instantly close the Y/N prompt and decline the action.
