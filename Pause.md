@@ -15,10 +15,10 @@ returns the player back to where they left off on the game.
 
 takes the player to the options screen.
 
-**Controls **
+**Controls**
 
 the controls will not be editable. This will take the player to a list of functions and and an image of the corresponding button.
 
-**Main menu **
+**Main menu**
 
 prompt appears Y/N. 'Yes' takes the player to the main menu, 'No' takes them back to the pause menu.
