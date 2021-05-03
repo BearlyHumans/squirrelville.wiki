@@ -15,16 +15,16 @@ Example:
 
 **Music Volume**
 
-changes the music volume, and saves the setting the next time the game is launched.
+changes the music volume, and saves the setting the next time the game is launched (No transition).
 
 **SFX Volume**
 
-changes the SFX volume, and saves the setting the next time the game is launched.
+changes the SFX volume, and saves the setting the next time the game is launched (No transition).
 
 **Resolution Editor**
 
-changes the resolution to suit most monitors and TV's, and saves the setting the next time the game is launched.
+changes the resolution to suit most monitors and TV's, and saves the setting the next time the game is launched (No transition).
 
 **Back**
 
-takes the player back to the pause menu or the main menu screen (depending on where they came from)
+takes the player back to the pause menu or the main menu screen (depending on where they came from). The transition for this button will be a camera pan to the LEFT of the screen (example below). 
