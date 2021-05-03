@@ -5,7 +5,7 @@ Example:
 (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
 ### Features:
-1. When hovering over a button, the text should enlarge by 5% and the colour should change to #.
+1. When hovering over a button, the text should enlarge by roughly 5% and the colour should change to #.
 2. When a button is selected, it should instantly transition to the next page. To keep it minimalistic, there is no animation or effect needed on the text. To indicate it has been pressed a small sound effect should play.
 
 ### Transitions:
