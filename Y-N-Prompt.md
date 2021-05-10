@@ -1,6 +1,6 @@
 # Y/N Prompt
 
-this will appear when the player is exiting the game, overriding a save, or exiting to the Main Menu. It should appear in the centre of the screen with the previous screen in the background. The screen behind should have a dark filter on top so it is easier to see the Y/N prompt. The transition of the prompt appearing should be instant. 
+this will appear when the player is exiting the game, overriding a save, or exiting to the Main Menu. It should appear in the centre of the screen with the previous screen in the background. The screen behind should have a dark filter (40% opacity) on top so it is easier to see the Y/N prompt. The transition of the prompt appearing should be instant. 
 
 - (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
 
