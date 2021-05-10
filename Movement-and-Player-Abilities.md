@@ -43,13 +43,17 @@ Players will make a small amount of noise while sprinting -- with nearby entitie
 
 Jumping is essentially a short hop to allow for a transition of states into climbing or gliding. Climbing will initiate if a player jumps into an object, and using the dash from a sprint right before a jump will provide extra force that skilled players can utilise to cross distances quickly.
 
+The player will have minimal air control while jumping without gliding, but will move in the same direction as before the jump with the same force.
+
 ### Climbing
 
 Climbing will initiate when a player jumps into an object or sprints into it, and will be very sticky. 
 
-The player cannot not fall off while climbing unless they reach the top of the object they are climbing, or they jump, which will send them backwards.
+The player cannot not fall off while climbing unless they reach the top of the object they are climbing, or if they jump which will send them backwards, then acting as a normal jump.
 
 ### Gliding
+
+The glide will allow players to slowly fall with horizontal control on a linear flat line.
 
 The squirrel's movement will need to be very smooth, meaning we need to make different moves seamlessly move into one another. For the glide this means the player should be able to transition from gliding to running, running to gliding, climbing to gliding etc. without being forced to stop or slow down. Through skillful maneuvering the player will be able to travel faster and further while gliding vs on foot, rewarding skillful and risky play. 
 
