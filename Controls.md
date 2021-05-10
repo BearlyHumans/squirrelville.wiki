@@ -1,13 +1,19 @@
 ## Controller
 
-**Left stick:** Move player  
-**Right stick:** Move camera  
-**Bottom face button:** Jump  
-**Left face button:** Sprint/climb/glide (contextual)  
-**Right face button:** Squeak (hold and release to bark)  
-**Left trigger:** Eat food    
-**Right trigger:** Spit out last eaten food
+**Move player:** Left stick 
+**Move camera:** Right stick        
+**Jump:** Bottom face button (hold for more air)  
+**Sprint/climb/glide:** Left face button (contextual)  
+**Squeak/bark:** Right face button (hold and release to bark)  
+**Eat food:** Left trigger   
+**Spit out last food:** Left trigger
 
 ## Keyboard and mouse
 
-_TBD_
+**Move player:** WASD 
+**Move camera:** Mouse        
+**Jump:** Space (hold for more air)  
+**Sprint/climb/glide:** Shift (contextual)  
+**Squeak/bark:** E (hold and release to bark)  
+**Eat food:** Left click   
+**Spit out last food:** Right click
