@@ -152,4 +152,41 @@ The woman will enter the bedroom periodically, which will give the player time t
 
 The house’s shape will then allow for an exciting, high-speed escape, back through the front door, bedroom window or garage door.
 
+# Zone 1 - Area 4: House 2
 
+![house 2 map](https://user-images.githubusercontent.com/48305155/117816022-6940be80-b2a9-11eb-8fb6-e7f79dbe835e.png)
+
+### What is the purpose of this area? 
+
+This house will be the harder of the two, and will be much less visibly inviting than the other. It is designed to teach players to think outside the box, and find solutions to problems that aren't necessarily immediately evident. It also will explicitly teach the player that not all humans are aggressive if they haven't encountered any yet, and will teach them how to hide from aggressive humans in tight spaces.
+
+The narrative of the house will have a sleepy father with a son that is slightly too good at being a bit loud for his sleeping dad, which will pose some unique gameplay and expression opportunities for the player. 
+
+### General AI Outline
+
+On entering the house, there will be a small sequence which will require some unique AI in order to get the front door open so the player can leave. This is: 
+* The son will be on the couch until the player enters the house for the first time. Once the player lands in the fireplace, the son will get excited, scream, and go looking for his dad -- checking first outside the previously closed front door, and leaving it open.
+
+Other general specs include:
+* The son will always follow the player, and will actively search for them when undetected
+* When the son sees the player, they will scream in excitement
+* The dad will be in his bed at all times unless disturbed by his son's screaming (which has unlimited radius), at which point he will walk to his son and tell him to be quiet.
+* If the dad spots the player, he will be in angry mode, and chase the player out of the house
+
+### Layout / Critical Path
+
+![house 2 critical path map](https://user-images.githubusercontent.com/48305155/117815945-5928df00-b2a9-11eb-9163-801a31ab0ac6.png)
+
+To start, players won't be able to just walk through the front door or climb into a window to enter. The only entry point into the house is its chimney, with a roof shape making climbing straight up impossible. The easiest path is to climb on the neighbouring house and jump from there, but other routes onto the roof are fine too, and encouraged.
+
+When the player lands in the fireplace, the son will be standing there and instantly make a lot of noise in excitement, drawing his father.  When not interrupted, the father will always be lying in his bed in the master bedroom with his eyes closed, but quickly walks straight to the son when woken up to ask him to be quiet (the son will not be quiet). 
+
+The critical food path starts downstairs further away from the master bedroom, but gradually moves closer and closer, making the time between the son cheering at the player and the father catching them shorter and shorter as they move deeper and learn the layout of the house more. 
+
+The player will need to hide from the father in the living room, with the most inviting option having direct line of sight to food in the kitchen, so the player will likely head there next, but will end up there regardless.
+
+Once done in the kitchen, the player will head upstairs closer to where the father is, and will need to utilise the space to hide more. More observant players will notice a hole in the wall leading to a safe roof storage area which the father will not enter, but has its entrances in dangerous spots. 
+
+Once done here, the player will have an exciting straight roll down through the front door.
+
+With line of sight to the food on the table, the player will likely explore there first
