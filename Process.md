@@ -27,6 +27,50 @@ Tasks begin in the "Backlog" column and make their way through each of the colum
 
 Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check/Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column.
 
+Each task is given a label to categorise them based on what the task involves.
+
+## From task to pull request
+
+### Preparation
+1. Establish requirements for the task.
+2. Clarify design requirements with game designers and programming requirements with programmers.
+
+### Setup
+3. Ensure your local repository is up to date (pull from origin).
+4. Create a branch from main for the task. Name it concisely and appropriately (lowercase with dashes separating words).
+
+### Development
+5. Commit frequently. Name each commit appropriately and concisely.
+6. Push your commits occasionally (after each work session and when you're ready to make a pull request).
+
+### Pull request
+7. Create a new pull request on GitHub from the [pull requests](https://github.com/BearlyHumans/squirrelville/pulls) tab.
+8. Use an appropriate title that perfectly describes the pull request in a short statement.
+9. Describe what the pull request adds/removes/fixes/improves/etc. Include any information that would bring a fellow teammate up to speed with what the pull request achieves.
+10. If possible, include screenshots, GIFs, or videos to demonstrate what the pull request achieves.
+11. Include a link to the Trello card this pull request is for and link to anything else of relevance (e.g. [GitHub issues](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)).
+12. If necessary, provide reproduction steps to make it easy for others to replicate what the pull request resolves.
+13. If the pull request is not ready to be merged for any reason, assign the "incomplete" tag to the pull request.
+14. Publish the pull request. You're done!
+
+## Merging a pull request
+
+Note: You are unable to merge your own pull requests.
+
+### Testing
+1. Checkout the branch of the pull request in your Git client of choice.
+2. Test the pull request by following any reproduction steps outlined.
+3. Attempt to ensure that no other features were broken by this pull request ([regression testing](https://en.wikipedia.org/wiki/Regression_testing)).
+
+### Reviewing
+5. If the pull request has faults or doesn't address most, if not all, of the requirements in the Trello card, leave a review requesting changes with an explanation of what needs to be addressed.
+4. If the pull request is good and addresses all, leave an approving review (with a kind message <3).
+
+### Merging
+
+5. When creating the merge commit, the default commit message is sufficient.
+6. Delete the branch after merging to keep the repository clean.
+
 # Process review (13/05/21)
 
 ### Version control
@@ -56,3 +100,11 @@ Issues:
 
 Solutions:
 1. Add more descriptive entry messages (without them becoming too long).
+
+### Task management
+
+Issues:
+1. It is unclear who is reviewing tasks in the "Check/Review" column.
+
+Solutions:
+1. State that you reviewed the task in the task description before moving it to the "Complete" column (e.g. "Reviewed by Jordan").
