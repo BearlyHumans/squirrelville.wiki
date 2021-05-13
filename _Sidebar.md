@@ -28,7 +28,7 @@
 
 **Level Designs**
 
-* [Zone 1: The Suburb](/Zone-1:-The-Suburb)
+* [Zone 1: The Suburb](./Zone-1:-The-Suburb)
 
 **Aesthetic**
 * [Style](Style)
