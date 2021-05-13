@@ -5,8 +5,10 @@ Humans will exist and act as an obstacle to the squirrel in their mission to ste
 More consistently, all humans will have:
 
 * The ability to chase player
+  - Has
 * A line of sight to detect the player
   - Be able to 
+  - 
 
 
 * The ability to detect if the player has stolen their own food
