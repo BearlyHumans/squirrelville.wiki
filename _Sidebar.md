@@ -1,61 +1,61 @@
-### [Home](..)
+### [Home](.)
 
 **Organisation**
 
-* [Team](../Team)
-* [Platform](../Platform)
-* [Intended Audience](../Target-Audience)
-* [The Schedule](../The-Schedule)
-* [Process](../Process)
-* [Software](../Software)
-* [Scope](../Scope)
-* [References](../References)
+* [Team](Team)
+* [Platform](Platform)
+* [Intended Audience](Target-Audience)
+* [The Schedule](The-Schedule)
+* [Process](Process)
+* [Software](Software)
+* [Scope](Scope)
+* [References](References)
 
 **Narrative**
 
-* [Story and Plot](../Story-and-Plot)
-* [Intro Cutscene](../Intro-Cutscene)
+* [Story and Plot](Story-and-Plot)
+* [Intro Cutscene](Intro-Cutscene)
 
 **The Machinery**
 
-* [Design Pillars](../Design-Pillars)
-* [The Loop](../The-Loop)
-* [Movement and Player Abilities](../Movement-and-Player-Abilities)
-* [Tree Stumps](../Tree-Stumps)
-* [Camera](../Camera)
-* [Controls](../Controls)
-* [NPCs](../NPCs)
+* [Design Pillars](Design-Pillars)
+* [The Loop](The-Loop)
+* [Movement and Player Abilities](Movement-and-Player-Abilities)
+* [Tree Stumps](Tree-Stumps)
+* [Camera](Camera)
+* [Controls](Controls)
+* [NPCs](NPCs)
 
 **Level Designs**
 
-* [Zone 1: The Suburb](../Zone-1:-The-Suburb)
+* [Zone 1: The Suburb](/Zone-1:-The-Suburb)
 
 **Aesthetic**
-* [Style](../Style)
-* [Setting](../Setting)
-* [Assets](../Assets)
+* [Style](Style)
+* [Setting](Setting)
+* [Assets](Assets)
 
 **Animation**
 
-* [Squirrel](../Squirrel-Animation)
-* [Koala](../Koala-Animation)
-* [Human](../Human-Animation)
+* [Squirrel](Squirrel-Animation)
+* [Koala](Koala-Animation)
+* [Human](Human-Animation)
 
 
 **User Interface**
 
-* [Main Menu](../Main-Menu)
-* [Begin](../Begin)
-* [Options](../Options)
-* [Pause](../Pause)
-* [In Game](../In-Game)
-* [Y/N Prompt](../Y-N-Prompt)
+* [Main Menu](Main-Menu)
+* [Begin](Begin)
+* [Options](Options)
+* [Pause](Pause)
+* [In Game](In-Game)
+* [Y/N Prompt](Y-N-Prompt)
 
 **Research**
 
-* [Alert Behaviour](../Alert-Behaviour)
-* [Investigative Behaviour](../Investigative-Behaviour)
-* [Play Behaviour](../Play-Behaviour)
-* [Grooming Behaviour](../Grooming-Behaviour)
-* [Foraging Behaviour](../Foraging-Behaviour)
-* [Caching Behaviour](../Caching-Behaviour)
+* [Alert Behaviour](Alert-Behaviour)
+* [Investigative Behaviour](Investigative-Behaviour)
+* [Play Behaviour](Play-Behaviour)
+* [Grooming Behaviour](Grooming-Behaviour)
+* [Foraging Behaviour](Foraging-Behaviour)
+* [Caching Behaviour](Caching-Behaviour)
