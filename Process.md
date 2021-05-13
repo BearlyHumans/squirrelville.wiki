@@ -25,7 +25,7 @@ Tasks begin in the "Backlog" column and make their way through each of the colum
 * **Check/Review:** Tasks that are awaiting someone to check it.
 * **Completed:** Completed tasks.
 
-Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check/Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column.
+Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check/Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column. The person who reviewed the task should state that in the description of the task (e.g. "Reviewed by Jordan").
 
 Each task is given a label to categorise them based on what the task involves.
 
