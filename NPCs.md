@@ -6,6 +6,9 @@ More consistently, all humans will have:
 
 * The ability to chase player
 * A line of sight to detect the player
+  - Be able to 
+
+
 * The ability to detect if the player has stolen their own food
 * The ability to catch the player
 * Routines
