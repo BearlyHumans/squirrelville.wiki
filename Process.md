@@ -12,6 +12,22 @@ Reviewers should refer to the requirements of the tasks the branch is addressing
 
 Communication among the team is conducted through [Discord](https://discord.com/), a free group chatting platform. Discord was chosen because, as a group primarily consisting of gamers, we have the most experience using Discord over alternatives like Slack. Furthermore, unlike Slack, Discord has voice and video sharing capabilities which make it much easier to collaborate online.
 
+The Discord server is split up into several categories containing many channels dedicated to specific aspects of our project. As of 13/05/21, our server is split up into 7 categories:
+
+* **Important:** Contains important links and information.
+* **General:** Contains general information and discussions not specific to the project.
+* **Pitch:** Contains discussions and information regarding pitches to supervisors and sound design students.
+* **Design:** Contains discussions about the design of the game and the game design document (this wiki).
+* **Development:** Contains discussions about the implementation of the game and any SWE40001-specific channels.
+* **Audio:** Contains discussions about SFX and music within the game.
+* **Voice Channels:** An area where we conduct weekly team meetings and collaborate.
+
+<details>
+  <summary>Screenshot</summary>
+
+  ![image](https://user-images.githubusercontent.com/62001991/118097666-539cd780-b416-11eb-93f9-14a757cc6d68.png)  
+</details>
+
 ## Task organisation
 
 [Trello](https://trello.com/) is a Kanban board used to manage the tasks that make up our project.
@@ -25,9 +41,15 @@ Tasks begin in the "Backlog" column and make their way through each of the colum
 * **Check/Review:** Tasks that are awaiting someone to check it.
 * **Completed:** Completed tasks.
 
+A snippet showing the layout of our Trello board is shown below.
+
+![image](https://user-images.githubusercontent.com/62001991/118096795-2d2a6c80-b415-11eb-9ec1-cc114bd13243.png)
+
 Each task has a list of requirements that need to be addressed in order for the task to be considered complete. Once complete, the task is moved to the "Check/Review" column where waits to be checked/reviewed by a fellow team member. It is then finally moved to the "Completed" column. The person who reviewed the task should state that in the description of the task (e.g. "Reviewed by Jordan").
 
-Each task is given a label to categorise them based on what the task involves.
+Each task is given a label to categorise them based on what the task involves. As of 13/05/21, the labels being used are as shown below.
+
+![image](https://user-images.githubusercontent.com/62001991/118096587-e63c7700-b414-11eb-9ab8-9b106c57612c.png)
 
 ## From task to pull request
 
