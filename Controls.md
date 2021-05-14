@@ -5,7 +5,7 @@
 **Jump:** Bottom face button (hold for more air)  
 **Sprint/climb/glide:** Left face button (contextual)  
 **Squeak/bark:** Right face button (hold and release to bark)  
-**Eat food:** Right bumper
+**Eat food:** Right bumper     
 **Spit out last food:** Left bumper
 
 ## Keyboard and mouse
