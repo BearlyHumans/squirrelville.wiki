@@ -51,6 +51,8 @@ Climbing will initiate when a player jumps into an object or sprints into it, an
 
 The player cannot not fall off while climbing unless they reach the top of the object they are climbing, or if they jump which will send them backwards, then acting as a normal jump.
 
+Players cannot climb upside down or at very steep backwards angles; this will be an important level design tool in naturally limiting the players' ability with the ability to climb essentially every surface for an infinite amount of time.
+
 ### Gliding
 
 The glide will allow players to slowly fall with horizontal control on a linear flat line.
