@@ -28,7 +28,7 @@
 
 **Level Designs**
 
-* [Zone 0: Koala Hideout](Koala-Hideout)
+* [Zone 0: Koala Hideout](./Zone-0:-Koala-Hideout)
 * [Zone 1: The Suburb](./Zone-1:-The-Suburb)
 
 **Aesthetic**
