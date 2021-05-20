@@ -130,3 +130,15 @@ Issues:
 
 Solutions:
 1. State that you reviewed the task in the task description before moving it to the "Complete" column (e.g. "Reviewed by Jordan").
+
+# Process review (20/05/21)
+
+### Time tracking
+
+Issues:
+1. Meetings are unorganised and switch topic often.
+2. It is hard to identify where time is spent because individual time logs contain multiple labels.
+
+Solutions:
+1. More structured meetings (put together a meeting agenda prior to the meeting)
+2. Stop Toggl when we move onto a different topic/task and ensure each individual time log has only one label assigned to it.
