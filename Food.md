@@ -8,12 +8,10 @@ Food will have the following interactions directly with the player:
 * React to the player's movement based on physics, able to be pushed around, dropped etc.
 * Be thrown with a tiny amount of force once spat out, held button press with quick acceleration to allow for fast selection of desired spitting amount.
 * Subtly move/fly towards the player's mouth on eat if they aren't directly on top of it anymore
-* 
 
 ### World Interaction
 
 * Naturally move and roll according to predictable physics
-*
 
 ### NPC Interaction
 * If a human discovers a piece of displaced food that they own, they will pick it up and store (possibly will need to be one at a time depending on our animation capability), and will then go straight to the nearest bin to throw out, only interrupted if finding another piece of food or the player directly interrupts them in any way
