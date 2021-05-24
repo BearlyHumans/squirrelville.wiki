@@ -25,6 +25,7 @@
 * [Camera](Camera)
 * [Controls](Controls)
 * [NPCs](NPCs)
+* [Food](Food)
 
 **Level Designs**
 
