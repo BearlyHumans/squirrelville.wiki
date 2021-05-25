@@ -4,6 +4,8 @@ Food will act as the main source of progress for the player, and defines their s
 
 Food will have the following interactions directly with the player:
 
+* Be edible while in nimble form, not edible while in ball form
+* Can be spat at any time other than while eating another piece of food
 * Play a short animation on eat, slightly slow player for this duration, and to act as a negligible timer in-between eating food to give a sense of weight and to avoid absolute spam (less than a second). 
 * React to the player's movement based on physics, able to be pushed around, dropped etc.
 * Be thrown with a tiny amount of force once spat out, held button press with quick acceleration to allow for fast selection of desired spitting amount.
