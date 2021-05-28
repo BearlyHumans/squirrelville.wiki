@@ -1,7 +1,7 @@
 # Options
 The options should be simple and easy to navigate, with some basic settings that can be changed.
 
-- (all buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font)
+* All buttons should have Traffic4 font - found here https://www.dafont.com/traffic-01-06.font
 
 ### Features:
 1. When hovering over a button, the text should enlarge by roughly 10% and the colour should change to #FFFFFF (White).
@@ -16,18 +16,22 @@ Example:
 
 **Music Volume**
 
-changes the music volume, and saves the setting the next time the game is launched (No transition).
+Changes the music volume, and saves the setting the next time the game is launched (No transition).
 
 **SFX Volume**
 
-changes the SFX volume, and saves the setting the next time the game is launched (No transition).
+Changes the SFX volume, and saves the setting the next time the game is launched (No transition).
+
+**Fullscreen Toggle** (not shown in image above)
+
+Toggles whether the game is in fullscreen or a window.
 
 **Resolution Editor**
 
-changes the resolution to suit most monitors and TV's, and saves the setting the next time the game is launched (No transition).
+Changes the resolution to suit most monitors and TV's, and saves the setting the next time the game is launched (No transition).
 
 **Back**
 
-takes the player back to the Pause Menu or the Main Menu screen (depending on where they came from). 
+Takes the player back to the Pause Menu or the Main Menu screen (depending on where they came from). 
 - If the player came from the Main Menu, the transition for this button will be a camera pan to the RIGHT of the screen (example below). 
 - If the player came from the Pause Menu, the transition for this button will be an instant fade back to the Pause Menu.
