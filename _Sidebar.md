@@ -49,6 +49,7 @@
 * [Main Menu](Main-Menu)
 * [Begin](Begin)
 * [Options](Options)
+* [Credits](Credits)
 * [Pause](Pause)
 * [In Game](In-Game)
 * [Y/N Prompt](Y-N-Prompt)
