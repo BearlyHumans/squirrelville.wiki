@@ -27,7 +27,7 @@
 * [NPCs](NPCs)
 * [Food](Food)
 
-**Level Designs**
+**Level Designs [Legacy]**
 
 * [Zone 0: Koala Hideout](./Zone-0:-Koala-Hideout)
 * [Zone 1: The Suburb](./Zone-1:-The-Suburb)
