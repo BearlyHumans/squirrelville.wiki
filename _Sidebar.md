@@ -53,6 +53,7 @@
 * [Pause](Pause)
 * [In Game](In-Game)
 * [Y/N Prompt](Y-N-Prompt)
+* [Dialogue](Dialogue)
 
 **Research**
 
