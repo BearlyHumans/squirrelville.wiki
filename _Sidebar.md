@@ -29,7 +29,7 @@
 
 **Level Designs**
 
-* [Post-Beach Challenge](Post-Beach-Challenge)
+* [Post-Beach Challenges](Post-Beach-Challenge)
 
 **Aesthetic**
 * [Style](Style)
