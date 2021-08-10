@@ -27,10 +27,7 @@
 * [NPCs](NPCs)
 * [Food](Food)
 
-**Level Designs [Legacy]**
 
-* [Zone 0: Koala Hideout](./Zone-0:-Koala-Hideout)
-* [Zone 1: The Suburb](./Zone-1:-The-Suburb)
 
 **Aesthetic**
 * [Style](Style)
@@ -63,3 +60,8 @@
 * [Grooming Behaviour](Grooming-Behaviour)
 * [Foraging Behaviour](Foraging-Behaviour)
 * [Caching Behaviour](Caching-Behaviour)
+
+**Level Designs [Legacy]**
+
+* [Zone 0: Koala Hideout](./Zone-0:-Koala-Hideout)
+* [Zone 1: The Suburb](./Zone-1:-The-Suburb)
