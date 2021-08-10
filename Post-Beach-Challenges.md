@@ -25,3 +25,17 @@ The player will need to walk over a log, and then jump while walking to move hig
 Once at the top, the player can turn into a ball, and can only roll back down, which will send them on a path towards the ramp. If they have enough speed, they can roll over the top of the jumping platform, or roll underneath and come back up. Both will give the player enough speed to move up the ramp.
 
 ![area1tophill](https://user-images.githubusercontent.com/48305155/128811509-e9568ade-668a-4d7c-897d-dba57f67ba33.jpg)
+
+
+# Challenge 2 - Climbing
+
+### What is the purpose of this area?
+
+**To test players on their ability in climbing, as well as rewarding exploration and experimentation**
+
+_What does this mean?_
+* Introducing slippery walls with rocky outcrops
+* Giving players multiple options and paths that lead to fun outcomes, especially when rolling
+
+### Layout / Critical Path
+
