@@ -27,7 +27,9 @@
 * [NPCs](NPCs)
 * [Food](Food)
 
+**Level Designs**
 
+* [Post-Beach Challenge](Post-Beach-Challenge)
 
 **Aesthetic**
 * [Style](Style)
