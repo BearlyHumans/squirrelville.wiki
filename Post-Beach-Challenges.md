@@ -43,6 +43,8 @@ This challenge will take place in a cave within the mountain. Players will begin
 
 The ramps overhead will be attached to high walls of the cave near the roof, so they will not be very visible from the bottom.
 
+There will be quite large railings to avoid having the player fall or roll off without much warning.
+
 ![area2overview](https://user-images.githubusercontent.com/48305155/128975466-3c7a36b9-8661-4f3b-be36-c299cac2a7ee.jpg)
 
 The entrance to this area will have some kind of element that will force players out of ball form on entrance in order to ensure that they move to the top of the level as intended. **We will need to brainstorm ideas for this**
@@ -82,3 +84,57 @@ The right path zig-zags along the wall, leading the player to the ramp.
 The left path curves along the left wall, and allows the player to roll off the path to land on the right path for a fun moment of player agency. This will not be clearly marked, allowing players to feel like they did this themselves.
 
 ![area2leftball](https://user-images.githubusercontent.com/48305155/128975462-adc77b9f-4122-4a57-b403-642e54f538b1.jpg)
+
+# Challenge 3 - THE (slightly) XXXTREME GAUNTLET
+
+### What is the purpose of this area?
+
+**As an 'exam', to test players on what they have learned in the previous challenges**
+
+_What does this mean?_
+* Using and combining all kinds of previously used mechanics
+* Being less forgiving with player mistakes
+
+### Layout / Critical Path
+
+This is a gauntlet challenge: if the player falls at any point, they will have to go back to the start. The floor will be much larger than in the picture, big enough to catch any spot that a player could fall. 
+
+There will be much more sparse railings to make the player feel uncomfortable.
+
+![area3overview](https://user-images.githubusercontent.com/48305155/128985130-e9830d98-3a9c-4ed7-8dfd-fa0fa4a76520.jpg)
+
+The start ramp will have the same **thing** that forces player out of ball on entrance.
+
+![area3start](https://user-images.githubusercontent.com/48305155/128986480-9e4b64c1-15d8-4631-b732-fdc72f86b683.jpg)
+
+The first two challenges are the same as what they have done before while on a much steeper incline; this will ramp tension up much faster. The climbing wall will have one rock and _just_ enough distance to make it to the top.
+
+![area3firsttwochallenges](https://user-images.githubusercontent.com/48305155/128985421-701044aa-1f23-460c-a9d2-21be60b94199.jpg)
+
+This will be a slightly inconspicuous and easy hole, which focused players will notice and easily jump over, with less attentive players falling. 
+
+![area3jumpclimb](https://user-images.githubusercontent.com/48305155/128985915-22925a9b-33ab-4def-88f6-37475d942618.jpg)
+
+If the player falls, they will need to climb up this more difficult climbing wall with a very small platform at the bottom with a number of holes. This is designed not to catch 100% of players, but to save those who have the ability to quickly improvise.
+
+![area3fallclimb](https://user-images.githubusercontent.com/48305155/128985914-e51dbd88-ddc6-431f-968b-13bcc5f9490f.jpg)
+
+This is the final challenge as a squirrel, which requires a jump from an elevated log. If the player falls, they can either start again or complete a challenging wall climb. This requires them to jump from wall to wall, as each rock outcrop on a single wall are too far from each other.
+
+![area3logclimb](https://user-images.githubusercontent.com/48305155/128986516-8488b035-3f87-41b9-8cf3-cf9019619a46.jpg)
+
+The player will have a largely inconsequential choice when in ball to move down the left, middle, or right path, with the middle path requiring a slightly trickier roll across the log. This ball roll is largely celebratory, and shouldn't be too tricky to complete.
+
+![area3balloverview](https://user-images.githubusercontent.com/48305155/128985063-fef1eaec-154f-4839-b81e-52bb20528528.jpg)
+
+![area3bottomballend](https://user-images.githubusercontent.com/48305155/128986654-3a5d6d9c-8afc-41b3-85d2-6fd43d19e101.jpg)
+
+These ramps should give the player catharsis: not too hard, but challenging and fast enough to let the player feel like they're _flying_, like they're achieving some impossible squirrely feat. 
+
+`potentially might want to line these ramps along a wall so the player can more reliably land on them by using the wall if it's too hard`
+
+![area3ramps](https://user-images.githubusercontent.com/48305155/128986585-1f28b07e-2348-46c1-837e-0c4fc20c8720.jpg)
+
+The last ramp should be slightly skinnier than the others. It should be noticeable, but not enough to make it significantly more difficult.
+
+![area3finalramp](https://user-images.githubusercontent.com/48305155/128986591-44767215-f9a0-4227-b5d1-18ac36d882aa.jpg)
