@@ -9,3 +9,6 @@ Characteristics
 * Maximum of 3-5 dialogue boxes in a single interaction.
 * The text will be on the HUD layer.
 * An image of the NPC will appear with the dialogue (doesn't need to be low poly like how the ones in Celeste aren't pixel art).
+
+Implementation
+* [How to Create a Flexible Dialogue System](https://youtube.com/playlist?list=PLCGaK2yqfY2IrJYnOnlgdmzWVUFXsRQXA)
