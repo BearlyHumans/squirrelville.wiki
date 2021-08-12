@@ -1,7 +1,8 @@
 Behaviour
-* Press button when in range of an NPC to start the dialogue.
-* Only visible while in range of the NPC.
+* Press button when in range of an NPC to start the dialogue (same as jump button).
+* Dialogue is only visible while in range of the NPC.
 * Leaving the range of the NPC resets the dialogue the next time you speak with them. The currently open dialogue box will automatically close.
+* NPCs will have a visual queue to show if they have dialogue the player needs to read.
 
 Characteristics
 * One sentence per dialogue.
