@@ -88,6 +88,8 @@ Note: You are unable to merge your own pull requests.
 4. If the pull request has faults or doesn't address most, if not all, of the requirements in the Trello card, leave a review requesting changes with an explanation of what needs to be addressed.
 5. If the pull request is good and addresses all requirements, leave an approving review (with a kind message <3).
 
+Feature pull requests must have an approving review from a designer and a programmer for them to be merged.
+
 ### Merging
 
 5. When creating the merge commit, the default commit message is sufficient.
