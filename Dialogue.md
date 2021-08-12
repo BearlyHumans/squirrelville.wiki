@@ -12,3 +12,4 @@ Characteristics
 
 Implementation
 * [How to Create a Flexible Dialogue System](https://youtube.com/playlist?list=PLCGaK2yqfY2IrJYnOnlgdmzWVUFXsRQXA)
+* [COOL DIALOG SYSTEM - EASY UNITY AND C# TUTORIAL](https://www.youtube.com/watch?v=f-oSXg6_AMQ)
