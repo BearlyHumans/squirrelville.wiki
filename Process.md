@@ -152,7 +152,7 @@ Issues:
 4. The programmers are not checking with the designers before merging new features.
 
 Solutions:
-1. Time estimates are to be added when a task is moved into the 'Doing' column on Trello. Jake was assigned to collates and manages time estimates.
+1. Time estimates are to be added when a task is moved into the 'Doing' column on Trello. Jake was assigned to collate and manages time estimates.
 2. A Trello power-up was added to allow us to track dependencies. Each teammate is responsible for identifying and adding the dependencies of the tasks they manage. Lachlan was assigned to manage risk.
 3. Jordan was assigned to implement and enforce a proper testing process.
 4. An approving review must be made by a designer on each feature pull request (on top of one from a programmer) before they can be merged.
