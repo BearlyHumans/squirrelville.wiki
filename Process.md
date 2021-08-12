@@ -142,3 +142,17 @@ Issues:
 Solutions:
 1. More structured meetings (put together a meeting agenda prior to the meeting)
 2. Stop Toggl when we move onto a different topic/task and ensure each individual time log has only one label assigned to it.
+
+# Process review (12/08/21)
+
+Issues:
+1. We are not providing task time estimates.
+2. We are not managing the risk associated with tasks. Furthermore, blocking points were difficult to identify with evidence.
+3. We lack a process for testing.
+4. The programmers are not checking with the designers before merging new features.
+
+Solutions:
+1. Time estimates are to be added when a task is moved into the 'Doing' column on Trello. Jake was assigned to collates and manages time estimates.
+2. A Trello power-up was added to allow us to track dependencies. Each teammate is responsible for identifying and adding the dependencies of the tasks they manage. Lachlan was assigned to manage risk.
+3. Jordan was assigned to implement and enforce a proper testing process.
+4. An approving review must be made by a designer on each feature pull request (on top of one from a programmer) before they can be merged.
