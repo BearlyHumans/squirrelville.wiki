@@ -85,8 +85,8 @@ Note: You are unable to merge your own pull requests.
 3. Attempt to ensure that no other features were broken by this pull request ([regression testing](https://en.wikipedia.org/wiki/Regression_testing)).
 
 ### Reviewing
-5. If the pull request has faults or doesn't address most, if not all, of the requirements in the Trello card, leave a review requesting changes with an explanation of what needs to be addressed.
-4. If the pull request is good and addresses all, leave an approving review (with a kind message <3).
+4. If the pull request has faults or doesn't address most, if not all, of the requirements in the Trello card, leave a review requesting changes with an explanation of what needs to be addressed.
+5. If the pull request is good and addresses all requirements, leave an approving review (with a kind message <3).
 
 ### Merging
 
