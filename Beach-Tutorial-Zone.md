@@ -11,4 +11,4 @@ These challenges include,
 
 The idea of this zone is to teach the player the mechanics, and then briefly test them on them, to make sure they know what they're doing before they are advanced to the next area. The zone is also quite small comparatively, so the player can get used to the controls and mechanics in a much more controlled environment. 
 
-![](https://imgur.com/a/5GIcXEh)
+![](https://i.imgur.com/mouLGoj.png)
