@@ -29,6 +29,7 @@
 
 **Level Designs**
 
+* [Beach Tutorial Zone](Beach-Tutorial-Zone)
 * [Post-Beach Challenges](Post-Beach-Challenges)
 
 **Aesthetic**
