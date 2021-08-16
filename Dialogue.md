@@ -10,6 +10,12 @@ Characteristics
 * The text will be on the HUD layer.
 * An image of the NPC will appear with the dialogue (doesn't need to be low poly like how the ones in Celeste aren't pixel art).
 
+Dialogue order
+1. Show core dialogue
+2. Trigger event to run code
+3. Iterate each extra dialogue one at a time for each subsequent interaction
+4. Repeat the last extra dialogue for each subsequent interaction
+
 Implementation
 * [How to Create a Flexible Dialogue System](https://youtube.com/playlist?list=PLCGaK2yqfY2IrJYnOnlgdmzWVUFXsRQXA)
 * [COOL DIALOG SYSTEM - EASY UNITY AND C# TUTORIAL](https://www.youtube.com/watch?v=f-oSXg6_AMQ)
