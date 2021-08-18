@@ -13,7 +13,7 @@ Characteristics
 * A sprite of the NPC will appear on the LEFT of the dialogue (doesn't need to be low poly like how the ones in Celeste aren't pixel art).
 * Each time a new sentence begins, the sprite should scale up by 10% and immediately return to its normal size (making it look as though the sprite is talking). 
 * Each time a new sentence appears, the dialogue box should shake slightly (immediately after the player presses "E" or "B").
-* SFX of that NPC should play each time a new sentence appears, and it should stop when the text reaches an end. 
+* SFX of that NPC should play each time a new sentence appears, and it should stop when the text reaches an end (at same time the DOWN arrow appears).
 
 Example
 * This is the closest example I can find that visually describes most of what is listed above
