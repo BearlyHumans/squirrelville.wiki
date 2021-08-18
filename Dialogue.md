@@ -2,7 +2,8 @@ Behaviour
 * When approaching an NPC, A popup that says press "E" (keyboard) or press "B" (xbox controller) should appear above the NPC's head. 
 * Once the player interacts with the NPC, The game will darken around 30%, and their dialogue box will appear (helping it stand out).
 * The squirrel will not be able to move while dialogue is visible.
-* When the sentence has finished an arrow should appear in the corner of the dialogue box pointing DOWN (a small animation will make this clearer). If the player presses "E" (keyboard) or presses "B" (xbox controller), the next sentence will appear. 
+* When the sentence has finished an arrow should appear in the corner of the dialogue box pointing DOWN (a small animation will make this clearer). 
+* When the player presses "E" (keyboard) or presses "B" (xbox controller), the next sentence will appear. 
 * Pressing "E" (keyboard) or pressing "B" (xbox controller) should also close the dialogue if that character has nothing else to say. 
 
 Characteristics
