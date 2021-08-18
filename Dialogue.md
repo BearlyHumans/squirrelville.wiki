@@ -16,6 +16,7 @@ Characteristics
 
 Example
 * This is the closest example I can find that visually describes most of what is listed above
+
 https://www.youtube.com/watch?v=4_YXjp5z7d4
 
 Dialogue order
