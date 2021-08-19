@@ -27,6 +27,7 @@
 * [Controls](Controls)
 * [NPCs](NPCs)
 * [Food](Food)
+* [Save and Load](Save-And-Load)
 
 **Level Designs**
 
