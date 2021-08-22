@@ -1,22 +1,22 @@
 ## Stages of movement
 
-The player has many movement techniques to provide them with an enjoyable experience, that also switches around to assist them in their ever-shifting goals. There are two forms that are dictated by the number of food items that the player is currently holding. 
+The player has many movement techniques to provide them with an enjoyable experience, that also switches around to assist them in their ever-shifting goals. There are two forms that can be controlled by the number of food items that the player is currently holding. 
 
 ### Nimble
 
 **Food:** 0-10 pieces  
-**Abilities:** Walk, sprint, jump, climb, glide, squeak
+**Abilities:** Walk, sprint, jump, climb, squeak
 
 This will be active while the player is surveying and scoping the area, and provides players with the most vertical movement options to accommodate this.
 
-Each piece of food the player eats while in this form will cause them to move marginally slower.
+Each piece of food the player eats while in this form will cause them to move _marginally_ slower.
 
 ### Ball
 
 **Food:** 10 pieces  
 **Abilities:** Roll, kick boost, gargled squeak
 
-The player will transition into ball form once they are carrying the maximum number of food, and this will primarily focus on making it fast and fun to escape back down to a tree stump or to Koala King to deposit the food. As they roll they will make a lot of noise, and alert all nearby humans to chase, accentuating this excitement.
+The player can transition into ball form once they are carrying enough food with a button press, and this will primarily focus on creating catharsis by allowing the player to effortlessly move back through spaces they hiked up as a squirrel, and using this speed to reach new areas. As they roll they will make a lot of noise, and alert all nearby humans to chase, accentuating this excitement.
 
 The player's movement here will be heavily reliant on using the shape of the world to gain momentum. Kick boost will give the player a boost to reach these high speeds, but won't be able to take them as far as smart use of the world will.
 
@@ -51,17 +51,7 @@ Climbing will initiate when a player jumps into an object or sprints into it, an
 
 The player cannot not fall off while climbing unless they reach the top of the object they are climbing, or if they jump which will send them backwards, then acting as a normal jump.
 
-Players cannot climb upside down or at very steep backwards angles; this will be an important level design tool in naturally limiting the players' ability with the ability to climb essentially every surface for an infinite amount of time.
-
-### Gliding
-
-The glide will allow players to slowly fall with horizontal control on a linear flat line.
-
-The squirrel's movement will need to be very smooth, meaning we need to make different moves seamlessly move into one another. For the glide this means the player should be able to transition from gliding to running, running to gliding, climbing to gliding etc. without being forced to stop or slow down. Through skillful maneuvering the player will be able to travel faster and further while gliding vs on foot, rewarding skillful and risky play. 
-
-The player will be able to initiate a glide from any spot higher than a flat plane, encouraging frequent use of this movement ability. 
-
-### Squeaking
+### Squeaking `out of scope?`
 
 On pressing the squeak button, the squirrel will squeak and attract attention to themselves. This will send nearby humans automatically into an 'alert' state and will react based on their own specific behaviour. On holding and releasing the button, the squirrel will **bark**, with a wider radius of effect, and a comedically aggressive sound.
 
@@ -83,7 +73,7 @@ The kick boost will be activated with the sprint button, and will function quite
 
 The kick boost will allow the player to give themselves a small boost of speed if they are struggling to use the level in a good way. This will give players a similar experience, and make them feel they have more agency in their movement with such a contrast to their previous moveset in Nimble Form
 
-### Gargled squeak
+### Gargled squeak `out of scope?`
 
 The squeak while in ball form no longer serves any impactful systems purpose as the player is almost always making noise by moving, but will have modified audio to sound more gargled, and exaggerate the fatness of the squirrel allowing players to still use humour while in ball form.
 
@@ -91,6 +81,6 @@ The squeak while in ball form no longer serves any impactful systems purpose as 
 
 ![Squirrel movement state graph](https://user-images.githubusercontent.com/48305155/116771338-e3916780-aa8d-11eb-9702-effc97d3ec0d.png)
 
-## Fast Travel
+## Fast Travel 
 
 As the player will eventually need to cover quite massive distances as they progress through the game, Koala King will have a giant catapult to act as a one-way fast travel to allow players to begin at the area they are up to, while still allowing them the enjoyment of rolling all the way back at high speeds.
