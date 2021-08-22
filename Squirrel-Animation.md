@@ -19,14 +19,17 @@ Reference:
 Unity assets:
 * https://assetstore.unity.com/packages/tools/animation/tail-animator-121819
 
-## Gliding animation
-When gliding our squirrel should stretch all its limbs out like a pancake. We should have some skin that stretches out and moves with the wind as a secondary movement.
-
-Reference:
-* https://www.youtube.com/watch?v=1-FHzf4xnWw&ab_channel=NatGeoWILD
-
 ## Ball animation
 The ball should roll smoothly and squash and stretch should be applied where it touches the ground. The limbs should slightly stick out and move with ragdoll physics. The tail should follow the rotation of the ball as a secondary movement.
 
 Reference:
 * https://www.youtube.com/watch?v=OfTrlaFdf2E&ab_channel=GoldenBalloon
+
+
+***
+
+## Gliding animation [Redundant]
+When gliding our squirrel should stretch all its limbs out like a pancake. We should have some skin that stretches out and moves with the wind as a secondary movement.
+
+Reference:
+* https://www.youtube.com/watch?v=1-FHzf4xnWw&ab_channel=NatGeoWILD
