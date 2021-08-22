@@ -80,7 +80,3 @@ The squeak while in ball form no longer serves any impactful systems purpose as 
 ## State graph
 
 ![Squirrel movement state graph](https://user-images.githubusercontent.com/48305155/116771338-e3916780-aa8d-11eb-9702-effc97d3ec0d.png)
-
-## Fast Travel 
-
-As the player will eventually need to cover quite massive distances as they progress through the game, Koala King will have a giant catapult to act as a one-way fast travel to allow players to begin at the area they are up to, while still allowing them the enjoyment of rolling all the way back at high speeds.
