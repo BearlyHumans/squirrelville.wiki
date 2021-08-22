@@ -1,13 +1,14 @@
-_YOU, a cheeky Texan squirrel find a crate full of food just lying around, so you hop in and eat it all!_
+_After accidentally getting kicked out of your nest, YOU: a cheeky squirrel find a crate full of food just lying around, so you hop in and eat it all!_
 
-_Problem is, the crate was headed for Australia, and belongs to a mean group of Koalas led by Koala King, and you quickly find yourself indebted to them to return the missing food._
+_Unfortunately, the crate is headed overseas - and after a few bumps, you end up stranded on a Australian island with a giant acorn atop a giant mountain._
 
-_They show you a nearby town to get this food -- with no other choice, you agree to help them._
+_A kind family of Koalas have been working towards the 'Superlyptus' Tree atop the mountain, so you decide to work together to reach the summit._
 
-_But will you put up with it forever, or will you rise up and claim this new place as your own?_
+_But will this unlikely alliance sprout into something more?_
 
 ----------------------------------------------------------------------------------------------------------
 
-Squirrelville takes place in a small Australian town during Autumn. A mob-like koala gang rule the outskirts of the town and see a unique opportunity when they find a squirrel wash up having eaten a shipment of their food -- convincing the squirrel that they owe them a hibernations' worth of food.
+Squirrelville takes place on a remote Australian island during summer. A family of hard-working koalas live here, who want nothing more than to get past the human town and reach the top of the mountain to find the 'Superlyptus Tree', which is also where the giant acorn resides.
 
-The player spends the game paying back Koala King by repeatedly infiltrating this small town, stealing as much food as they can and rolling it back. The koala gang are ungrateful for the player’s efforts throughout the game, culminating when the player becomes a ball so big that the squirrel knocks Koala King into the sun, and the gang has no choice but to worship their new leader: Squirrel King, ruler of Squirrelville.
+The player spends the game gradually moving up the mountain, conquering each area and feeding the koalas to construct paths across blocked areas. The koalas slowly become more and more fond of the squirrel, and when they reach the top they accept him as one of their own, crafting a replica of his old 'Squirrelville' sign out of some bark from the Superlyptus' trunk.
+
