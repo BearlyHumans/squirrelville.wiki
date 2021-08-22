@@ -8,10 +8,10 @@ While in squirrel  form, this will be made up of the player choosing to walk, sp
 
 # Secondary Loop
 
-The secondary loop of Squirrelville requires the player to analyse the world based on where food will be found, and to seek it out. 
+The secondary loop of Squirrelville requires the player to analyse the world based on where their next objective is, and to seek it out. This could be food, a koala, a ramp, or a platforming object like a climbing wall.
 
-As minimalism is one of our core pillars, it is important that the player feels they are driving their own sense of play without us intruding on that. Food will be placed in a way to string players along, as well as utilisation of landmarks to give the player a place to mentally work towards while doing this.
+As minimalism is one of our core pillars, it is important that the player feels they are driving their own sense of play without us intruding on that. Food will be placed in a way to string players along, as well as utilisation of landmarks to give the player a place to mentally work towards while doing this, also giving them touchstones to measure their current progress up the mountain.
 
 # Tertiary Loop
 
-The overarching goal for the player is to collect food for Koala King in order to pay off their debt. The player will need to consistently return to give food, being reminded of this goal because of it. As the player does this, there will be physical changes to Koala King's hideout to signal the player's progress, encouraging them to push further.
+The overarching goal for the player is to get to the top of the mountain to get a giant acorn. The mountain is split into several open areas with a gate to the next requiring a certain number of food to encourage exploration. Each area will then be punctuated with a number of more linear platforming challenges that test their current ability, and ensure they are ready for the next area.
