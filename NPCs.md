@@ -4,7 +4,7 @@ Humans will exist and act as an obstacle to the squirrel in their mission to ste
 
 Humans will have 3 different behaviours:
 
-# Aggressive
+### Aggressive
 ----
 * Passive
 ----
