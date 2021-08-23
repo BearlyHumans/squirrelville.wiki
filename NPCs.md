@@ -4,7 +4,7 @@ Humans will exist and act as an obstacle to the squirrel in their mission to ste
 
 All humans will have to ability to follow a set out path and walk between desired locations. Humans will behave differently to the player depending on what behaviour is set for them
 These behaviours are:
-
+----
 ### Aggressive
 Aggressive humans will be able to check if the player is inside their field of view and if so stop following their path and chase the player.
 They will chase the player for a certain amount of time or for a certain distance before walking back to their last path point.
