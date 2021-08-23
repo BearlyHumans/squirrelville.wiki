@@ -16,6 +16,7 @@ If a human catches the player the human will then freeze (catch the player) and 
 ----
 ### Passive
 Passive humans will ignore the player out in the world and continue along their set out path
+
 ----
 
 ### Friendly
