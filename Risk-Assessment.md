@@ -6,7 +6,7 @@ Two ways to manage and identify key risks and issues in the project we are using
 
 On our Trello board linking tasks via dependency links is a way to highlight to each member of the project whether or not their task they are working on is blocking or linked to another members task.
 
-![test](https://imgur.com/oHRxiMX)
+![image](https://imgur.com/oHRxiMX)
 
 ----
 
