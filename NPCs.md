@@ -2,7 +2,8 @@
 
 Humans will exist and act as an obstacle to the squirrel in their mission to steal food and get to the top of the mountain. They will have unique behaviours depending on location, described in their respective level outlines. They will be placed in the residential area of the island.
 
-All humans will have to ability to follow a set out path and walk between desired locations. Humans will behave differently to the player depending on what behaviour is set for them
+All humans will have to ability to follow a set out path and walk between desired locations. Humans will behave differently towards the player depending on what behaviour is set for them
+
 These behaviours are:
 
 ----
