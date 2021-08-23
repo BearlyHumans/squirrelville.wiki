@@ -17,7 +17,7 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 
 | No. | Description | Probability | Impact | Affects | 
 | --- | --- | --- | --- | --- |
-| 1 | Length of game is getting too long | Medium | Medium | Designers |
+| 1 | ~~Length of game is getting too long~~ | ~~Medium~~ | ~~Medium~~ | ~~Designers~~ |
 | 2 | Needing to learn new tools to complete certain aspects | Low | High | Everyone |
 | 3 | Constant design changes | High | High | Everyone |
 | 4 | Working on things that are out of scope | Low | High | Everyone |
