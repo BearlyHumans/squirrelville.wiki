@@ -17,4 +17,12 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 
 | No. | Description | Probability | Impact | Affects | Solution | 
 | --- | --- | --- | --- | --- | --- |
-| 1 | test | test | test | test | test|
+| 1 | Length of game is getting too long | Medium | Medium | test | test |
+| 2 | Needing to learn new tools to complete certain aspects | Low | High | test | test |
+| 3 | Constant design changes | High | High | test | test|
+| 4 | Working on things that are out of scope | Low | High | test | test |
+| 5 | Working and prioritising the incorrect tasks | Low | Low | test | test |
+| 6 | Not testing enough to be sure features are needed or not | Medium | Low | test | test|
+| 7 | Unsure of what features are still needed | Medium | High | test | test|
+| 8 | Covid and motivation issues | High | Medium | test | test|
+| 9 | | |  |  | |
