@@ -13,16 +13,16 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 
 ### Risk Table
 
-Another method for highlighting issues and risks that aren't necessarily on Trello cards/tasks is a Risk Assessment table. Here each risk is given and ID and description and then a probability and impact rating (Low, Medium, High). Risks with High in both categories and raised at each meeting to assess if the risk has been addressed. 
+Another method for highlighting issues and risks that aren't necessarily on Trello cards/tasks is a Risk Assessment table. Here each risk is given and ID and description and then a probability and impact rating (Low, Medium, High). Risks with High in both categories and raised at each meeting to assess if the risk has been addressed. A column is also added to highlight which group of people on the project the risk most affects; Programmers, Artists, Level Designers, e.g.
 
-| No. | Description | Probability | Impact | Affects | Solution | 
+| No. | Description | Probability | Impact | Affects | 
 | --- | --- | --- | --- | --- | --- |
-| 1 | Length of game is getting too long | Medium | Medium | test | test |
-| 2 | Needing to learn new tools to complete certain aspects | Low | High | test | test |
-| 3 | Constant design changes | High | High | test | test|
-| 4 | Working on things that are out of scope | Low | High | test | test |
-| 5 | Working and prioritising the incorrect tasks | Low | Low | test | test |
-| 6 | Not testing enough to be sure features are needed or not | Medium | Low | test | test|
-| 7 | Unsure of what features are still needed | Medium | High | test | test|
-| 8 | Covid and motivation issues | High | Medium | test | test|
-| 9 | | |  |  | |
+| 1 | Length of game is getting too long | Medium | Medium | Designers |
+| 2 | Needing to learn new tools to complete certain aspects | Low | High | Everyone |
+| 3 | Constant design changes | High | High | Everyone |
+| 4 | Working on things that are out of scope | Low | High | Everyone |
+| 5 | Working and prioritising the incorrect tasks | Low | Low | Everyone |
+| 6 | Not testing enough to be sure features are needed or not | Medium | Low | Programmers |
+| 7 | Unsure of what features are still needed | Medium | High | Designers |
+| 8 | Covid and motivation issues | High | Medium | Everyone |
+| 9 | | |  |  |
