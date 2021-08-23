@@ -23,6 +23,7 @@ Passive humans will ignore the player out in the world and continue along their 
 Friendly humans will be able to detect when the player is within their field of view and turn to look at the player. If the player approaches to within a certain distance then they will drop food for the player to collect. They will have a set amount of time before they can give the player more food
 
 Friendly humans can also be given a set of path points to follow
+
 ----
 
 
