@@ -1,8 +1,15 @@
 ## Behaviours
 
-Humans will exist and act as an obstacle to the squirrel in their mission to steal food. They will have unique behaviours depending on location, described in their respective level outlines.
+Humans will exist and act as an obstacle to the squirrel in their mission to steal food and get to the top of the mountain. They will have unique behaviours depending on location, described in their respective level outlines. They will be placed in the residential area of the island.
 
-More consistently, all humans will have:
+Humans will have 3 different behaviours:
+
+* Aggressive
+----
+* Passive
+----
+* Friendly
+----
 
 * The ability to chase player
   - Has a boundary that limits the humans ability to chase the player. 
