@@ -4,7 +4,7 @@ Two ways to manage and identify key risks and issues in the project we are using
 
 ### Task Dependencies 
 
-On our Trello board linking tasks via dependency links is a way to highlight to each member of the project whether or not their task they are working on is blocking or linked to another members task.
+On our Trello board linking tasks via dependency links is a way to highlight to each member of the project whether or not the task they are working on is blocking or linked to another members task.
 
 ![dependad](https://user-images.githubusercontent.com/20939519/130406939-322bf004-1566-4381-9736-2a5f495f69e3.PNG)
 ![dependada2](https://user-images.githubusercontent.com/20939519/130406942-ee7fb734-397c-45c2-b9d3-ce0d83ef8d75.PNG)
@@ -13,7 +13,7 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 
 ### Risk Table
 
-Another method for highlighting issues and risks that aren't necessarily on Trello cards/tasks is a Risk Assessment table. Here each risk is given and ID and description and then a probability and impact rating (Low, Medium, High). Risks with High in both categories and raised at each meeting to assess if the risk has been addressed. A column is also added to highlight which group of people on the project the risk most affects; Programmers, Artists, Level Designers, e.g.
+Another method for highlighting issues and risks that aren't necessarily on Trello cards/tasks is a Risk Assessment table. Here each risk is given an ID and description and then a probability and impact rating (Low, Medium, High). Risks with High in both categories are raised at each meeting to assess if the risk has been addressed. A column is also added to highlight which group of people on the project the risk most affects; Programmers, Artists, Level Designers, e.g.
 
 | No. | Description | Probability | Impact | Affects | 
 | --- | --- | --- | --- | --- |
@@ -25,4 +25,5 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | 6 | Not testing enough to be sure features are needed or not | Medium | Low | Programmers |
 | 7 | Unsure of what features are still needed | Medium | High | Designers |
 | 8 | Covid and motivation issues | High | Medium | Everyone |
-| 9 | | |  |  |
+| 9 | Not ensuring the codebase is well kept | Medium | Medium | Programmers |
+| 10 | | |  |  |
