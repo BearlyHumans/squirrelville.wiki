@@ -26,4 +26,5 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | 7 | Unsure of what features are still needed | Medium | High | Designers |
 | 8 | Covid and motivation issues | High | Medium | Everyone |
 | 9 | Not ensuring the codebase is well kept | Medium | Medium | Programmers |
-| 10 | | |  |  |
+| 10 | Only being able to have 1 person work on the island design at a time | High | Medium | Designers |
+| 11 | | |  |  |
