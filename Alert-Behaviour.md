@@ -5,7 +5,7 @@ A squirrel in upright positions (#1 and #2) flexes the forelegs at the elbows an
 <details>
   <summary>Alert postures of squirrels</summary>
 
-  ![Alert postures of squirrels](https://github.com/102747419/definitely-humans/blob/main/wiki-assets/alert-postures.png)
+  ![Alert postures of squirrels](https://user-images.githubusercontent.com/62001991/130950557-ab033cf8-a6dc-4286-98e0-6c0c73c12090.png)
 </details>
 
 ***
