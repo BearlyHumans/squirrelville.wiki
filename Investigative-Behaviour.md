@@ -3,7 +3,7 @@ A fourth type of investigative behavior involves approaching a strange object. T
 <details>
   <summary>Investigative behaviour of squirrels</summary>
 
-  ![Investigative behaviour of squirrels](https://github.com/102747419/definitely-humans/blob/main/wiki-assets/investigative-behaviour.png)
+  ![Investigative behaviour of squirrels](https://user-images.githubusercontent.com/62001991/130950648-f313c518-2c20-4f8c-9c54-e225c7ab3dfd.png)
 </details>
 
 ***
