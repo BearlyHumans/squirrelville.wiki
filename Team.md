@@ -1,7 +1,6 @@
 ## Design & Art
 
 **Luke Perry (101466564) - Director**
-
 Roles: Lead Artist, 3D Animation, 3D Character Models, World Design, Project Managing
 [GitHub](https://github.com/lukeperry1998), [Email](mailto:Lukeperry1998@outlook.com)
 
