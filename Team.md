@@ -53,3 +53,10 @@ Lead Composer
 Composer
 
 [Email](mailto:andyallardice@gmail.com)
+
+
+## Marketing
+
+**Nic Dennis**
+
+**Anita Cercarelli**
