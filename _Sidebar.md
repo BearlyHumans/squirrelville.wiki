@@ -22,7 +22,7 @@
 * [Design Pillars](Design-Pillars)
 * [The Loop](The-Loop)
 * [Movement and Player Abilities](Movement-and-Player-Abilities)
-* [Tree Stumps](Tree-Stumps)
+* [Fast Travel](Fast-Travel)
 * [Camera](Camera)
 * [Controls](Controls)
 * [NPCs](NPCs)
