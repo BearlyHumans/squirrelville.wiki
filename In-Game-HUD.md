@@ -4,7 +4,7 @@ On the top left of the screen, there will be a row of acorns that indicate how m
 
 ### Current objective
 
-On the top right of the screen, there will be a wooden sign hanging from the top of the screen that displays the current objective. The sign will slide in and out from the top of the screen depending on if the squirrel currently has an objective.
+On the top right of the screen, there will be a wooden sign hanging from the top of the screen that displays the current objective. The sign will slide in and out from the top of the screen when the squirrel receives an objective. It will also slide in while paused if the squirrel currently has an objective.
 
 ### Mockup
 
