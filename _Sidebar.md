@@ -53,7 +53,7 @@
 * [Options](Options)
 * [Credits](Credits)
 * [Pause](Pause)
-* [In Game](In-Game)
+* [In Game HUD](In-Game-HUD)
 * [Y/N Prompt](Y-N-Prompt)
 * [Dialogue](Dialogue)
 
