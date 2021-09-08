@@ -1,6 +1,6 @@
 ### Acorn counter
 
-On the top right of the screen, there will be a row of acorns that indicate how much food the squirrel currently has swallowed. The faded out acorns are the maximum number of acorns the squirrel can swallow at once, and the visible acorns that have a glowing outline are the amount the squirrel currently has swallowed. The circle behind one of the acorns indicates the number of acorns the squirrel needs to swallow to be able to turn into ball form.
+On the top left of the screen, there will be a row of acorns that indicate how much food the squirrel currently has swallowed. The faded out acorns are the maximum number of acorns the squirrel can swallow at once, and the visible acorns that have a glowing outline are the amount the squirrel currently has swallowed. The circle behind one of the acorns indicates the number of acorns the squirrel needs to swallow to be able to turn into ball form.
 
 ### Current objective
 
