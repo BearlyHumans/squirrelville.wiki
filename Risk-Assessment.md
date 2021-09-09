@@ -21,7 +21,7 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | 2 | Needing to learn new tools to complete certain aspects | Low | High | Everyone |  |
 | 3 | Constant design changes | High | High | Everyone |  |
 | 4 | Working on things that are out of scope | Low | High | Everyone |  |
-| 5 | Working and prioritising the incorrect tasks | Low | Low | Everyone |  |
+| 5 | Working and prioritizing the incorrect tasks | Low | Low | Everyone |  |
 | 6 | Not testing enough to be sure features are needed or not | Medium | Low | Programmers |  |
 | 7 | Unsure of what features are still needed | Medium | High | Designers |  |
 | 8 | Covid and motivation issues | High | Medium | Everyone |  |
@@ -32,5 +32,4 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 
 
 Risks managed: 
-
-    * 1 -
+1. 
