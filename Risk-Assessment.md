@@ -33,4 +33,4 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 
 Risks managed: 
 
-    * [1] -
+    * 1 -
