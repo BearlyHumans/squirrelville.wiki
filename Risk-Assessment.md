@@ -29,3 +29,7 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | 10 | Only being able to have 1 person work on the island design at a time | High | Medium | Designers |  |
 | 11 | Members needing time for other subjects | High | Medium |  Everyone |  |
 | 12 | |  |  |  |  |
+
+
+Risks managed:
+    *[1] -
