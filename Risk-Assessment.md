@@ -31,5 +31,6 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | 12 | |  |  |  |  |
 
 
-Risks managed:
-    *[1] -
+Risks managed: 
+
+    * [1] -
