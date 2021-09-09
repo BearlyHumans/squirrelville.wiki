@@ -44,7 +44,7 @@
 * [Squirrel](Squirrel-Animation)
 * [Koala](Koala-Animation)
 * [Human](Human-Animation)
-
+* [Clouds](Clouds)
 
 **User Interface**
 
