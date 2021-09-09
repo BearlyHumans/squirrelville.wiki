@@ -32,4 +32,4 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 
 
 Risks managed: 
-1. 
+* 1. The length of Game has been scaled back and a set time length has been agreed on by the group (10-15min)
