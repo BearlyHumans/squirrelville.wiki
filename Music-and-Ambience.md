@@ -24,10 +24,10 @@ Planned tracks:
 
 ### Ambient tracks
 
-Beach: Seagulls and waves
-Forest: Birds
-Playground/neighbourhood: Birds
-Summit climb: Howling wind
-Summit top: Whip birds
+**Beach:** Seagulls and waves  
+**Forest:** Birds  
+**Playground/neighbourhood:** Birds  
+**Summit climb:** Howling wind  
+**Summit top:** Whip birds
 
 Regular wind is used in most places
