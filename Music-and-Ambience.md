@@ -4,7 +4,7 @@ Specific areas of the map will play different music. As the player moves between
 
 ### Ambience behaviour
 
-Similar to how music works, areas of the map will play different ambient noises. The game will randomly pick from a list of noises to play at random times.
+Similar to how music works, areas of the map will play different ambient noises. The game will allow multiple ambient tracks to play at the same time.
 
 ### Technical details
 
@@ -21,3 +21,13 @@ Planned tracks:
 
 * Intro
 * Ball descent
+
+### Ambient tracks
+
+Beach: Seagulls and waves
+Forest: Birds
+Playground/neighbourhood: Birds
+Summit climb: Howling wind
+Summit top: Whip birds
+
+Regular wind is used in most places
