@@ -25,7 +25,7 @@
 * [Fast Travel](Fast-Travel)
 * [Camera](Camera)
 * [Controls](Controls)
-* [Objectives] (Objectives)
+* [Objectives](Objectives)
 * [NPCs](NPCs)
 * [Food](Food)
 * [Save and Load](Save-And-Load)
