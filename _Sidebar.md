@@ -30,6 +30,8 @@
 * [Food](Food)
 * [Save and Load](Save-And-Load)
 * [Music and Ambience](Music-and-Ambience)
+* [Respawning](Respawning)
+
 
 **Level Designs**
 
