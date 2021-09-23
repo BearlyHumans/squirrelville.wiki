@@ -18,17 +18,20 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | No. | Description | Probability | Impact | Affects | Raised by |
 | --- | --- | --- | --- | --- | --- |
 | 1 | ~~Length of game is getting too long~~ | ~~Medium~~ | ~~Medium~~ | ~~Designers~~ |  |
-| 2 | Needing to learn new tools to complete certain aspects | Low | High | Everyone |  |
+| 2 | ~~Needing to learn new tools to complete certain aspects~~ | ~~Low~~ | ~~High~~ | ~~~Everyone~~ |  |
 | 3 | Constant design changes | High | High | Everyone |  |
-| 4 | Working on things that are out of scope | Low | High | Everyone |  |
-| 5 | Working and prioritizing the incorrect tasks | Low | Low | Everyone |  |
-| 6 | Not testing enough to be sure features are needed or not | Medium | Low | Programmers |  |
-| 7 | Unsure of what features are still needed | Medium | High | Designers |  |
-| 8 | Covid and motivation issues | High | Medium | Everyone |  |
+| 4 | ~~Working on things that are out of scope~~ | ~~Low~~ | ~~High~~ | ~~Everyone~~ |  |
+| 5 | Working and prioritizing the incorrect tasks | Medium | Medium | Everyone |  |
+| 6 | Not enough play testing | Medium | Medium | Everyone |  |
+| 7 | ~~Unsure of what features are still needed~~ | ~~Medium~~ | ~~High~~ | ~~Designers~~ |  |
+| 8 | Covid and motivation issues | Hedium | High | Everyone |  |
 | 9 | Not ensuring the codebase is well kept | Medium | Medium | Programmers |  |
-| 10 | Members needing time for other subjects | High | Medium |  Everyone |  |
-| 11 | |  |  |  |  |
+| 10 | |  |  |  |  |
 
 
 Risks managed: 
-* 1 : The length of Game has been scaled back and a set time length has been agreed on by the group (10-15min)
+* 1: The length of the Game has been scaled back and a set time length has been agreed on by the group (10-15min)
+* 2: Tied into rescoping of game, everyone's tasks have either been scaled back or assigned to someone who knows the tools
+* 7: Tied into rescoping, games core elements have been discussed at addressed
+* 4: Scope of the game has been discussed and each member is aware of what features are being included.
+
