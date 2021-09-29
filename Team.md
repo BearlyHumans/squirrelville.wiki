@@ -57,7 +57,7 @@ Music Creation
 ## Marketing
 
 Main Focus Marketing
-[Email](mainfocusmarket@gmail.com)
+[Email](mailto:mainfocusmarket@gmail.com)
 
 **Nicholas Dennis - Marketing**
 
