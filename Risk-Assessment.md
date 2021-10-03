@@ -15,6 +15,14 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 
 Another method for highlighting issues and risks that aren't necessarily on Trello cards/tasks is a Risk Assessment table. Here each risk is given an ID and description and then a probability and impact rating (Low, Medium, High). Risks with High in both categories are raised at each meeting to assess if the risk has been addressed. A column is also added to highlight which group of people on the project the risk most affects; Programmers, Artists, Level Designers, e.g.
 
+## Risk Table
+|  | Very Unlikely | Unlikely | Possible | Likely | Highly Likely |
+| No Impact | Low | Low | Low | Med | Med |
+| Minor Impact | Low | Low | Med | Med | High |
+| Moderate Impact | Low | Med | Med | High| High |
+| Major impact | Med | Med | High | High | Very High |
+| Critical Impact | Med | High | High | Very High | Very High |
+
 | No. | Description | Probability | Impact | Affects | Raised by |
 | --- | --- | --- | --- | --- | --- |
 | 1 | ~~Length of game is getting too long~~ | ~~Medium~~ | ~~Medium~~ | ~~Designers~~ |  |
