@@ -25,6 +25,8 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | Major impact | Med | Med | High | High | Very High |
 | Critical Impact | Med | High | High | Very High | Very High |
 
+- This matrix is used to categorize risks, using likelihood against the impact of each risk to get a "score".
+
 | No. | Description | Probability | Impact | Affects | Raised by |
 | --- | --- | --- | --- | --- | --- |
 | 1 | ~~Length of game is getting too long~~ | ~~Medium~~ | ~~Medium~~ | ~~Designers~~ |  |
