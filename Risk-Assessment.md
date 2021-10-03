@@ -18,6 +18,7 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 ### Risk Table
 
 | no. | Very Unlikely | Unlikely | Possible | Likely | Highly Likely |
+| --- | --- | --- | --- | --- | --- |
 | No Impact | Low | Low | Low | Med | Med |
 | Minor Impact | Low | Low | Med | Med | High |
 | Moderate Impact | Low | Med | Med | High | High |
