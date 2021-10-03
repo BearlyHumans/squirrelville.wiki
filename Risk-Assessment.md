@@ -19,7 +19,7 @@ Another method for highlighting issues and risks that aren't necessarily on Trel
 | no | Very Unlikely | Unlikely | Possible | Likely | Highly Likely |
 | No Impact | Low | Low | Low | Med | Med |
 | Minor Impact | Low | Low | Med | Med | High |
-| Moderate Impact | Low | Med | Med | High| High |
+| Moderate Impact | Low | Med | Med | High | High |
 | Major impact | Med | Med | High | High | Very High |
 | Critical Impact | Med | High | High | Very High | Very High |
 
