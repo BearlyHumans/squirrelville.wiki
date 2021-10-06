@@ -7,13 +7,14 @@
 ## Play Testing 1:
 
 * This first playtesting sessions aim was to gauge more general feedback (as opposed to more specific details) relating to the overall enjoyment of the game, how the controls felt, and initial impressions 
+
 Feedback Form:
 * https://docs.google.com/forms/d/e/1FAIpQLSfBrM-rlnW0kvKCf_2qbyaFiu_8gVo57C46OY8o6SYx43fisw/viewform
 
 Feedback Answers:
 * https://docs.google.com/forms/d/1F_iHu5sawX3h9c5d4ae5rZfFwFU_u6HOY8DIKu6ZgMk/edit#responses
 
-Main Feedback:
+Feedback Summary:
 * Overall feeling and design of the game was good
 * Ball mode, before playtesting discussions were had about if ball mode was needed in the game but feedback from this playtest has shown that many people liked the feel and play of ball mode so efforts will be made to keep it and include more puzzle designs around it
 * Rolling around was the main feature many testers enjoyed
