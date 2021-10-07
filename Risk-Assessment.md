@@ -11,6 +11,14 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 
 ----
 
+### Task Dependencies 
+
+Excel Spreadsheets are made in order to better understand group members' feelings on each risk. These spreadsheets evolve over time and are used in order to calculate the average Risk Rating for each risk.
+
+* https://docs.google.com/spreadsheets/d/1MN-AYv43GijHlUKuehS1oQDivQIUm1VG/edit?rtpof=true#gid=1093415199 
+*https://docs.google.com/spreadsheets/d/1MoytfHc8-aCWe3iFw8DbQgDnsJGCF9Wk/edit#gid=1093415199
+
+----
 ## Risk Table
 
 Another method for highlighting issues and risks that aren't necessarily on Trello cards/tasks is a Risk Assessment table. Here each risk is given an ID and description and then a probability and impact rating (Low, Medium, High). Risks with High in both categories are raised at each meeting to assess if the risk has been addressed. A column is also added to highlight which group of people on the project the risk most affects; Programmers, Artists, Level Designers, e.g.
