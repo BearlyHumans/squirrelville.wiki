@@ -11,7 +11,7 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 
 ----
 
-### Task Dependencies 
+### Excel spreadsheet tools
 
 Excel Spreadsheets are made in order to better understand group members' feelings on each risk. These spreadsheets evolve over time and are used in order to calculate the average Risk Rating for each risk.
 
