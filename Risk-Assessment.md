@@ -16,7 +16,8 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 Excel Spreadsheets are made in order to better understand group members' feelings on each risk. These spreadsheets evolve over time and are used in order to calculate the average Risk Rating for each risk.
 
 * https://docs.google.com/spreadsheets/d/1MN-AYv43GijHlUKuehS1oQDivQIUm1VG/edit?rtpof=true#gid=1093415199 
-*https://docs.google.com/spreadsheets/d/1MoytfHc8-aCWe3iFw8DbQgDnsJGCF9Wk/edit#gid=1093415199
+
+* https://docs.google.com/spreadsheets/d/1MoytfHc8-aCWe3iFw8DbQgDnsJGCF9Wk/edit#gid=1093415199
 
 ----
 ## Risk Table
