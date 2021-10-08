@@ -61,7 +61,7 @@
 * [In Game HUD](In-Game-HUD)
 * [Y/N Prompt](Y-N-Prompt)
 * [Dialogue](Dialogue)
-* [Tutorial Dialogue](Tutorial Dialogue)
+* [Tutorial Dialogue](Tutorial-Dialogue)
 
 
 **Research**
