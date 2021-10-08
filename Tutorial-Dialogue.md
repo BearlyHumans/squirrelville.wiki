@@ -1,4 +1,4 @@
-# Purpose
+### Purpose
 
 These dialogue boxes will be used to teach the player what to do during the early stages of the game. 
 
