@@ -15,5 +15,5 @@ The design for these tutorial boxes will look like it does in the image above. T
 
 ![image](https://user-images.githubusercontent.com/72909556/136531094-9f30afb7-41c5-44ed-bfd6-cac0120ad1d1.png)
 
-The tutorial box will be triggered to appear once the player enters a box collider and it will stay on the screen until the player has left that box. This way the player will not accidentally skip past it and not know what to do. The image above shows an example of how these boxes will be placed inside of Unity. 
+The tutorial box will be triggered to appear once the player enters a box collider and it will stay on the screen until the player has left that box. This way the player will not accidentally skip past it or forget what to do. The image above shows an example of how these boxes will be placed inside of Unity. 
 
