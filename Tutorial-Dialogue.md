@@ -4,7 +4,7 @@ These dialogue boxes will be used to teach the player what to do during the earl
 
 ### Functionality
 
-They should function by appearing once the player is near a task (eg. ramp) and disappear once the player has finished that task. 
+They should appear on screen when the player is near a task (eg. a ramp) and disappear once the player has finished that task. 
 
 ### Design
 
