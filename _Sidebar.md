@@ -32,6 +32,7 @@
 * [Save and Load](Save-And-Load)
 * [Music and Ambience](Music-and-Ambience)
 * [Respawning](Respawning)
+* [Layers](Layers)
 
 
 **Level Designs**
