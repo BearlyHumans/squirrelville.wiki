@@ -15,9 +15,14 @@ On our Trello board linking tasks via dependency links is a way to highlight to 
 
 Excel Spreadsheets are made in order to better understand group members' feelings on each risk. These spreadsheets evolve over time and are used in order to calculate the average Risk Rating for each risk.
 
+* Iteration 1
 * https://docs.google.com/spreadsheets/d/1MN-AYv43GijHlUKuehS1oQDivQIUm1VG/edit?rtpof=true#gid=1093415199 
 
+* Iteration 2
 * https://docs.google.com/spreadsheets/d/1MoytfHc8-aCWe3iFw8DbQgDnsJGCF9Wk/edit#gid=1093415199
+
+*Iteration 3
+* https://docs.google.com/spreadsheets/d/1zfqIhsWYD1k2MRM7Z-P4kXBF58pYNdb8/edit#gid=1093415199
 
 ----
 ## Risk Table
@@ -57,5 +62,5 @@ Risks managed:
 * 2: Tied into rescoping of game, everyone's tasks have either been scaled back or assigned to someone who knows the tools
 * 7: Tied into rescoping, games core elements have been discussed at addressed
 * 4: Scope of the game has been discussed and each member is aware of what features are being included.
-* 5. Team members are now correctly using trello to address which tasks should be a main priority.
+* 5: Team members are now correctly using trello to address which tasks should be a main priority.
 
