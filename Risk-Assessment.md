@@ -21,7 +21,7 @@ Excel Spreadsheets are made in order to better understand group members' feeling
 * Iteration 2
 * https://docs.google.com/spreadsheets/d/1MoytfHc8-aCWe3iFw8DbQgDnsJGCF9Wk/edit#gid=1093415199
 
-*Iteration 3
+* Iteration 3
 * https://docs.google.com/spreadsheets/d/1zfqIhsWYD1k2MRM7Z-P4kXBF58pYNdb8/edit#gid=1093415199
 
 ----
